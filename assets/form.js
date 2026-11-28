@@ -220,7 +220,8 @@
       prefilled = encoded.length < 7000;
       url = `${base}/new/${config.branch}/${dir}?filename=${encodeURIComponent(c.id + '.json')}` + (prefilled ? `&value=${encoded}` : '');
       steps = prefilled ? [
-        'Click <b>Open GitHub</b>. The new file opens with its name and contents already filled in.',
+        'Click <b>Open GitHub</b>. The new file opens with its name and contents filled in.',
+        'If the editor is empty, click inside it and press <b>Ctrl+V</b> to paste the file.',
         'Click <b>Commit changes</b>, then <b>Commit changes</b> again in the pop-up.'
       ] : [
         'Click <b>Open GitHub</b>. A new file opens with its name filled in.',
