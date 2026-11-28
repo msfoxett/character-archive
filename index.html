@@ -75,7 +75,7 @@
 
       document.getElementById('roster').replaceChildren(...shown.map(c => {
         const card = el('a.card', { href: `character.html?id=${c.id}` },
-          el('div.card__img', el('img', { src: c.images.tiles[1] || c.images.tiles[0], alt: '', loading: 'lazy' })),
+          el('div.card__img', el('img', { src: c.images.tiles[0] || c.images.icon, alt: '', loading: 'lazy' })),
           el('div.card__body',
             el('div.card__name', c.name),
             el('div.card__alias', c.alias ? 'AKA ' + c.alias : ' '),
