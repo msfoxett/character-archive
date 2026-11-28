@@ -11,13 +11,32 @@ const Archive = (() => {
     return res.json();
   }
 
+  /* Which character files exist? Ask GitHub for the folder listing so a newly
+     committed file shows up without editing any list. If the API is unavailable
+     (rate limit, offline), fall back to data/characters/index.json. */
+  async function listCharacterIds(config) {
+    try {
+      const url = `https://api.github.com/repos/${config.owner}/${config.repo}/contents/${config.charactersPath}?ref=${config.branch}`;
+      const res = await fetch(url, { headers: { Accept: 'application/vnd.github+json' } });
+      if (!res.ok) throw new Error('api ' + res.status);
+      const files = await res.json();
+      const ids = files
+        .filter(f => f.type === 'file' && f.name.endsWith('.json') && f.name !== 'index.json')
+        .map(f => f.name.replace(/\.json$/, ''));
+      if (ids.length) return ids;
+      throw new Error('empty');
+    } catch {
+      return getJSON(`${config.charactersPath}/index.json`);
+    }
+  }
+
   async function loadAll() {
-    const [sites, ids] = await Promise.all([
-      getJSON('data/sites.json'),
-      getJSON('data/characters/index.json')
-    ]);
-    const chars = await Promise.all(ids.map(id => getJSON(`data/characters/${id}.json`)));
-    return { sites, chars };
+    const [config, sites] = await Promise.all([getJSON('data/config.json'), getJSON('data/sites.json')]);
+    const ids = await listCharacterIds(config);
+    /* A file committed seconds ago may not be published yet — skip it quietly. */
+    const results = await Promise.allSettled(ids.map(id => getJSON(`${config.charactersPath}/${id}.json`)));
+    const chars = results.filter(r => r.status === 'fulfilled').map(r => r.value);
+    return { config, sites, chars };
   }
 
   /* tiny DOM builder: el('div.class#id', {attrs}, children...) */

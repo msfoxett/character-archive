@@ -11,7 +11,7 @@
   <header class="topbar">
     <a class="topbar__brand" href="index.html"><span class="topbar__site" id="site-name">CHARACTER ARCHIVE</span></a>
     <span class="topbar__crumb">→ ROSTER</span>
-    <nav class="topbar__sites" id="site-switch" aria-label="Sites"></nav>
+    <div class="topbar__right"><nav class="topbar__sites" id="site-switch" aria-label="Sites"></nav><a class="addlink" id="addlink" href="form.html">+ NEW CHARACTER</a></div>
   </header>
 
   <main class="wrap">
@@ -39,6 +39,7 @@
       applyTheme(current, site);
       document.getElementById('site-name').textContent = site.name.toUpperCase();
       document.title = `${site.short} · Character Archive`;
+      document.getElementById('addlink').href = `form.html?site=${current}`;
 
       /* site switcher (only shows when there's more than one site) */
       const sw = document.getElementById('site-switch');

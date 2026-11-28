@@ -11,6 +11,7 @@
   <header class="topbar">
     <a class="topbar__brand" id="back" href="index.html"><span class="topbar__site" id="site-name">CHARACTER ARCHIVE</span></a>
     <span class="topbar__crumb">→ VIEWING PROFILE</span>
+    <div class="topbar__right"><a class="addlink" id="editlink" href="form.html">EDIT FILE</a></div>
   </header>
 
   <main class="wrap" id="dossier"></main>
@@ -32,6 +33,7 @@
     document.title = `${c.name} · ${site.short}`;
     document.getElementById('site-name').textContent = site.name.toUpperCase();
     document.getElementById('back').href = `index.html?site=${c.site}`;
+    document.getElementById('editlink').href = `form.html?id=${c.id}`;
 
     /* ---------- hero ---------- */
     const tiles = c.images.tiles || [];

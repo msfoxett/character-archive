@@ -32,7 +32,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .topbar__site { color: var(--text-strong); }
 .topbar__crumb { color: var(--accent2); }
-.topbar__sites { margin-left: auto; display: flex; gap: 6px; }
+.topbar__sites { display: flex; gap: 6px; }
+/* edit / add links on the archive pages */
+.addlink { font-family: var(--font-mono); font-size: 10px; letter-spacing: .2em; color: var(--text-dim); border: 1px solid var(--line); padding: 4px 10px; }
+.addlink:hover { color: var(--accent2); border-color: var(--accent2); }
+.topbar__right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
 .sitebtn { background: none; border: 1px solid var(--line); padding: 4px 10px; letter-spacing: .15em; }
 .sitebtn.is-on { border-color: var(--accent2); color: var(--accent2); }
 

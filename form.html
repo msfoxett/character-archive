@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character Form · Character Archive</title>
+  <link rel="stylesheet" href="themes/base.css">
+  <link rel="stylesheet" href="themes/form.css">
+  <link rel="stylesheet" id="theme" href="themes/dyk.css">
+</head>
+<body class="page-form">
+  <header class="topbar">
+    <a class="topbar__brand" href="index.html"><span class="topbar__site" id="site-name">CHARACTER ARCHIVE</span></a>
+    <span class="topbar__crumb" id="crumb">→ NEW SUBJECT FILE</span>
+  </header>
+
+  <main class="wrap">
+    <form id="cform" class="cform" autocomplete="off" novalidate>
+
+      <!-- ===== Basics ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">Subject file</h2>
+        <div class="fgrid">
+          <label class="f">Site<select id="site" required></select></label>
+          <label class="f">Status
+            <select id="status"><option>Active</option><option>WIP</option><option>Hiatus</option><option>Retired</option></select>
+          </label>
+          <label class="f f--wide">Name<input id="name" required placeholder="Character name"></label>
+          <label class="f">File ID <small>(used in the link, set automatically)</small><input id="id" pattern="[a-z0-9-]+" placeholder="character-name"></label>
+          <label class="f">Alias<input id="alias" placeholder="nickname / codename"></label>
+          <label class="f">Group<input id="group" list="group-list" placeholder="pick or type"><datalist id="group-list"></datalist></label>
+          <label class="f">Deviation level<input id="di" placeholder="e.g. DI-4"></label>
+          <label class="f f--wide">Jcink profile link<input id="profile" type="url" placeholder="https://site.jcink.net/index.php?showuser=…"></label>
+        </div>
+      </section>
+
+      <!-- ===== Ident ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">SYS.IDENT</h2>
+        <p class="fhelp">Leave any row blank to hide it. Add rows for anything your site's profile has.</p>
+        <div id="ident" class="rows"></div>
+        <button type="button" class="fbtn-add" data-add="ident">+ Add field</button>
+        <div class="fgrid">
+          <label class="f f--wide">Face claim<input id="faceclaim" placeholder="face claim name"></label>
+          <label class="f f--check"><input type="checkbox" id="twinning"> Twinning allowed</label>
+        </div>
+      </section>
+
+      <!-- ===== Images ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">Images</h2>
+        <div class="fgrid">
+          <label class="f f--wide">Face claim / icon image<input id="img-icon" type="url" placeholder="https://..."></label>
+          <label class="f f--wide">Tile 1 <small>(main image: roster card + big collage tile)</small><input class="img-tile" type="url" placeholder="https://..."></label>
+          <label class="f f--wide">Tile 2<input class="img-tile" type="url" placeholder="https://..."></label>
+          <label class="f f--wide">Tile 3<input class="img-tile" type="url" placeholder="https://..."></label>
+          <label class="f f--wide">Tile 4 <small>(optional)</small><input class="img-tile" type="url" placeholder="https://..."></label>
+        </div>
+        <div class="previews" id="previews"></div>
+      </section>
+
+      <!-- ===== Biometrics ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">SYS.BIOMETRIC</h2>
+        <div class="statgrid" id="stats"></div>
+        <h3 class="fsub">Deviations</h3>
+        <div id="deviations" class="rows"></div>
+        <button type="button" class="fbtn-add" data-add="deviations">+ Add deviation</button>
+        <div class="fgrid">
+          <label class="f f--wide">Skills <small>(comma separated)</small><input id="skills" placeholder="skill one, skill two"></label>
+          <label class="f f--wide">Body modifications<input id="mods" placeholder="tattoos, piercings…"></label>
+        </div>
+      </section>
+
+      <!-- ===== Network ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">SYS.SOCIAL</h2>
+        <h3 class="fsub">Network</h3>
+        <div id="network" class="rows"></div>
+        <button type="button" class="fbtn-add" data-add="network">+ Add connection</button>
+        <h3 class="fsub">Plot hooks</h3>
+        <div id="hooks" class="rows"></div>
+        <button type="button" class="fbtn-add" data-add="hooks">+ Add hook</button>
+      </section>
+
+      <!-- ===== Dossier ===== -->
+      <section class="fsec">
+        <h2 class="fsec__title">SYS.NOTES</h2>
+        <div class="fgrid">
+          <label class="f f--wide">Content warnings <small>(comma separated)</small><input id="warnings" placeholder="warning one, warning two"></label>
+          <label class="f f--wide">Tagline <small>(one line per row, shows under the name)</small><textarea id="tagline" rows="3"></textarea></label>
+        </div>
+        <h3 class="fsub">Freeform sections</h3>
+        <details class="cheat">
+          <summary>Formatting shortcuts</summary>
+          <div class="cheat__grid">
+            <code>blank line</code><span>new paragraph</span>
+            <code>&gt; text</code><span>quote line (lyrics, mottos)</span>
+            <code>! text</code><span>note / callout box</span>
+            <code>## text</code><span>small orange heading</span>
+            <code>img: https://…</code><span>image</span>
+            <code>KEY :: value</code><span>readout row (stack them for a table)</span>
+          </div>
+        </details>
+        <div id="freeform" class="rows"></div>
+        <button type="button" class="fbtn-add" data-add="freeform">+ Add section</button>
+      </section>
+
+      <!-- ===== Save ===== -->
+      <section class="fsec fsec--save">
+        <div class="save__msg" id="msg" role="status"></div>
+        <div class="save__btns">
+          <button type="submit" class="btn btn--primary" id="save">SAVE TO GITHUB ↗</button>
+          <button type="button" class="btn" id="preview-btn">PREVIEW FILE</button>
+          <button type="button" class="btn" id="download">DOWNLOAD FILE</button>
+        </div>
+        <pre class="jsonout" id="jsonout" hidden></pre>
+      </section>
+    </form>
+  </main>
+
+  <div class="handoff" id="handoff" hidden>
+    <div class="handoff__box">
+      <div class="panel__head">// FILE COPIED</div>
+      <p id="handoff-text"></p>
+      <ol id="handoff-steps"></ol>
+      <div class="save__btns">
+        <a class="btn btn--primary" id="handoff-go" target="_blank" rel="noopener">OPEN GITHUB ↗</a>
+        <button type="button" class="btn" id="handoff-copy">COPY AGAIN</button>
+        <button type="button" class="btn" id="handoff-close">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">CODED BY MSFOXETT</footer>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/freeform.js"></script>
+  <script src="assets/form.js"></script>
+</body>
+</html>
