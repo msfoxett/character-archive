@@ -1,0 +1,93 @@
+{
+  "id": "percy-hwawon",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=102",
+  "status": "Active",
+  "name": "Percy Hwawon",
+  "alias": "Percy",
+  "group": "red dwarf",
+  "ident": {
+    "Age": "27",
+    "Birth Date": "March 20",
+    "Ethnicity": "Korean American",
+    "Hometown": "Solis, CA",
+    "Residence": "solis",
+    "District": "city center",
+    "Neighborhood": "the tangle",
+    "Occupation": "Corner Flower Seller",
+    "Orientation": "pan sexual/romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "kim taehyung",
+  "twinning": false,
+  "di": "DI-6",
+  "stats": { "power": 85, "speed": 65, "agility": 50, "endurance": 25, "teamwork": 25, "technique": 50 },
+  "deviations": [
+    {
+      "name": "Chlorokinesis",
+      "desc": "Percy is able to mentally or physically summon, control, and manipulate plants, flowers, wood, and vegetation. Growing and maintaining life within plants costs Percy a little bit of energy. Decomposing plants gives Percy a little bit of energy.",
+      "weakness": "There is a give and take with his deviation. If he's not careful he can exert to much energy and leave nothing for himself. But also vice versa. When he takes the energy from vegetation it can give him a little bit of high. A risk in itself that he had to be wary of."
+    },
+    {
+      "name": "Sunlight Absorption",
+      "desc": "Percy has faint markings that span his shoulder blades and collar bones. They are dark green in coloration and glow when he's exposed to sunlight. When they are glowing he is actively absorbing sunlight that his body converts into energy.",
+      "weakness": "When Percy goes more than a few days without direct sunlight he gets fatigued and weak. He can still function but he becomes extremely sluggish and extremely irritable. His skin gets a sickly parlor to it until he spends any amount of time in the sun."
+    }
+  ],
+  "skills": ["horticulture", "climbing", "herbalism", "weather/light reading"],
+  "mods": "birthmarks - shoulders & collar bones",
+  "network": [
+    { "name": "Baek Jaehyun", "url": "https://devil.jcink.net/index.php?showuser=101", "ship": "Jacey", "status": "Romantic", "note": "The moon to his sun, The night to his day. A man he's desperate to understand" },
+    { "name": "Medea Hwawon", "url": "https://devil.jcink.net/index.php?showuser=90", "ship": "", "status": "Familial", "note": "His older sister who he grew daisies for just to see her smile." }
+  ],
+  "hooks": [
+    { "title": "Regular Customers", "text": "Percy tries to sell his flowers on the same street corners on the same days; as long as the police allow. He tries to tell his regulars if this changes. And his recent relocation has not stopped him from doing his work daily." },
+    { "title": "The Threats", "text": "Percy's life has been threatened once because of his sister's business practices. He doesn't seem to see the threat as real. Eventually I'd like someone to show him just how real that threat is." }
+  ],
+  "warnings": ["absent parents", "illegal dealings", "death threats"],
+  "tagline": ["home, a place where i can go", "// to take this off my shoulders someone take me home //"],
+  "freeform": [
+    {
+      "title": "sun · moon · rising",
+      "blocks": [
+        { "type": "img", "src": "https://i.pinimg.com/736x/c1/8d/e7/c18de7b3691097f20baf82d451a82781.jpg" },
+        { "type": "kv", "rows": [
+          ["SUN", "pisces — loves deep, soft heart, dreamy nature"],
+          ["MOON", "taurus — reliable, stubborn, devoted"],
+          ["RISING", "cancer — nurturing, overly sensitive, loyal"]
+        ]},
+        { "type": "img", "src": "https://i.pinimg.com/1200x/2a/c6/56/2ac656df67958f9f1cc1786b279b5b93.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/92/f7/41/92f741aaf36048b6abdfd321bfb114bd.jpg" }
+      ]
+    },
+    {
+      "title": "the daisy",
+      "blocks": [
+        { "type": "p", "text": "His parents were not cruel. They were simply gone in the way that working people are gone. Up before the smog cleared and home after it settled again. Leaving behind rent money and grocery money and really not much else. Solis doesn't forgive absences lightly, and so what raised Percy really, was Medea. Three years older, and gentle in away that had nothing to do with softness. She was the one who showed up, who noticed and who mad sure he hate. Everything he knows about being loved he learned from watching her decide to do it, day after day, in a place that didn't make it easy." },
+        { "type": "p", "text": "Medea has the same gift he does, in the technical sense. In every other sense its a different thing entirely. Where his hands coax out daisies, hers coax out nightshade, oleander, the wide patient mouths of things that eat." },
+        { "type": "p", "text": "He wasn't allowed near what she grew. Not from cruelty, but from care that looked, from the outside, almost severe. She kept her garden fenced off from him. And yet she showed the plants the same kindness. That was how he learned that even plants with thorns deserved the same care as every other things." },
+        { "type": "p", "text": "He was four the first time something green moved because he wanted it to. Medea had come home upset. From what he didn't ask, he was five, and he knelt in the dead dirt behind their building. In soil that hadn't held anything living in years if not longer. And beneath where his hands had gotten dirty from the oily soil a single daisy had grown. He picked it and gave it to her without a word. Because love did not need words." },
+        { "type": "p", "text": "The sun thing came later, and meaner. A stretch of days where the smog sat low and thick over Solis. No signs of lifting, and Percy found himself hollowed out, slow, and feeling wrong. It took longer than it should have for him to connect the ache to the grey sky. He doesn't love that its needed. He's spent a long time treating it like a preference instead. A good mood, a nice day, rather than admitting his body simply does not run well without it." },
+        { "type": "p", "text": "His daily daisy became what he decided to do with his life. Bouquets grown rather than bought, colors that shouldn't survive Solis air. Carried daily into Halcyon and sold on which ever corner would have him. It wasn't much but it was enough. He and Dea kept a roof and each other. He was, for a long time, unreasonably happy doing something so small. He didn't know that about himself. That he could want so little and mean it. But then just as quickly it was taken away." }
+      ]
+    },
+    {
+      "title": "the unlocked cage",
+      "blocks": [
+        { "type": "p", "text": "He put together what she did, it wasn't hard. There were enough people he didn't recognize, and enough plants that he did to figure out what she was selling. But it wasn't his business. Poison doesn't stay quiet forever though, and when the people she'd sold to came looking for a way to hurt her, they looked at him. They weren't subtle, but they weren't meant to be." },
+        { "type": "p", "text": "He'd met Jaehyun before any of this mattered. A bad night out alone turned worse, and a bouncer who notice before Percy would've admitted he needed noticing. Nothing more to it than that. A face he kept going back to until it wasn't just half remembered. He saw something beyond the tattooes and the flat words. He saw a man that looked dangerous and just like his sisters plants, deserved the care all the same." },
+        { "type": "p", "text": "But now Jaehyun's house feels like an unlocked cage. Its not safe for him to be with his sisters. But he'd never been more than a days walk away from her. The doors aren't locked; he's tested it more than once. Walked out just to prove he still could, made the trip back to Medea against the very loud disapproval of a man who is technically never actually stopping him. He always goes back to her. He always comes back to Jae, too. And that second part used to bother him more than it does now." },
+        { "type": "p", "text": "He'd tell you the visits to Medea are the point, and the returning to Jaehyun's is just logistics, where he sleeps, who's paying for it, nothing more. He's aware, on the days he's honest with himself, that this stopped being entirely true a while ago. That there's a difference between staying somewhere because you have nowhere else to go and staying somewhere because some small, unadmitted part of you doesn't want to leave. He hasn't sorted out yet which one this is. He's not in a hurry to." }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/1200x/16/81/ed/1681ed37c1f21813dc4e7afea8c549a0.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/f2/c3/a2/f2c3a2cabb661745112f63ff1d2f9a33.jpg",
+      "https://i.pinimg.com/1200x/52/53/85/5253852357813456e17707ec24d8b156.jpg",
+      "https://i.pinimg.com/736x/75/5c/62/755c62e43fd8aba5baac24bfd9cb164f.jpg",
+      "https://i.pinimg.com/736x/b0/d5/43/b0d543d0c9da96fbbf7d9fd464e0f702.jpg"
+    ]
+  }
+}

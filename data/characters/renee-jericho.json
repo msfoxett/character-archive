@@ -1,0 +1,134 @@
+{
+  "id": "renee-jericho",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=5",
+  "status": "Active",
+  "name": "Renee Jericho",
+  "alias": "",
+  "group": "protostar",
+  "ident": {
+    "Age": "34",
+    "Birth Date": "May 17th",
+    "Ethnicity": "caucasion",
+    "Hometown": "halcyon, ca",
+    "Residence": "halcyon",
+    "District": "city center",
+    "Neighborhood": "the maw",
+    "Occupation": "Hero - Police Divison",
+    "Orientation": "heterosexual/romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "elizabeth olson",
+  "twinning": false,
+  "di": "DI-6",
+  "stats": { "power": 85, "speed": 25, "agility": 35, "endurance": 75, "teamwork": 100, "technique": 95 },
+  "deviations": [
+    {
+      "name": "Kinetic Energy Absorption",
+      "desc": "Renee passively absorbs kinetic energy from all sources. And object in motion produces kinetic energy. From the energy used to move her own body to the energy that is exerted to move vehicles, objects and anything else around her. Its not massive drain but a consistent barely noticeable draw.",
+      "weakness": "Her body is accustomed to having this additional source of energy. Without objects in motion, including her own body she will begin to feel overly tired and exhausted. And it does require being around things that move or that she moves. Its why she works out in the mornings, as its the 'jump start' she needs to feel awake."
+    },
+    {
+      "name": "Kinetic Energy Manipulation",
+      "desc": "The energy that Renee absorbs she is able to manipulate in a lot of different ways from concentrated blasts, small constructs, force fields, and charging an object with kinetic energy to thrust it in a direction. Her force fields absorb kinetic energy of objects that move towards and hit it.",
+      "weakness": "She's got to have energy to absorb in order to manipulate it. If her reserves are drained dry she's got absolutely nothing to use. She also can not strengthen her body in anyway with kinetic energy. So she's still at an extreme risk of injuring herself and reacting only as fast as her body allows."
+    }
+  ],
+  "skills": ["reading situations", "taking orders", "making executive decisions", "hostage negotiations", "search and rescue"],
+  "mods": "pierced ears",
+  "network": [],
+  "hooks": [
+    { "title": "listen here old man", "text": "renee's now retired father" },
+    { "title": "like oil and water", "text": "loud mouth partner that while their abilities work extremely well together their personalities are worlds apart." }
+  ],
+  "warnings": ["parental death", "witness protection", "stalking"],
+  "tagline": [],
+  "freeform": [
+    {
+      "title": "witness record",
+      "blocks": [
+        { "type": "kv", "rows": [
+          ["NAME", "renee e. jericho"],
+          ["STATUS", "active"],
+          ["AGE", "twelve years"],
+          ["PROFILE", "urgent status"],
+          ["ASSIGNED AGENT", "v.handler"],
+          ["CLASSIFICATION", "RESTRICTED"],
+          ["STATUS", "REGISTERED"],
+          ["DURATION", "TBD"]
+        ]}
+      ]
+    },
+    {
+      "title": "psych evaluation",
+      "blocks": [
+        { "type": "note", "text": "How does this whole situation make you feel?" },
+        { "type": "p", "text": "Powerless." },
+        { "type": "note", "text": "Yeah, being forced to hide does take away some of the power you have doesn't it?" },
+        { "type": "p", "text": "I know I can keep myself safe. But..." },
+        { "type": "note", "text": "But?" },
+        { "type": "p", "text": "Dad would worry, and if he worries he gets distracted. If he gets distracted he'll get hurt." },
+        { "type": "note", "text": "Right. Does this go back to your mom?" },
+        { "type": "p", "text": "Her lips purse slightly, knuckles white against the faded denim of her jeans as she sits on that old couch. Yeah, I guess so. Watching her die on tv like that. It could happen to him if he's not careful" },
+        { "type": "note", "text": "He's never been a careful man has he?" },
+        { "type": "p", "text": "She laughs, its weak, almost wet like she's fighting back tears. He bulldozes through walls with his strength. Him and careful don't even reside in the same universe." },
+        { "type": "note", "text": "Do you truly believe he'll keep that promise to get you back home?" },
+        { "type": "p", "text": "Yeah. He's always been one to keep his promises. Its why he never promised that he wouldn't die. Because that was always one promise he said he wasn't sure he could keep." }
+      ]
+    },
+    {
+      "title": "security breach",
+      "blocks": [
+        { "type": "p", "text": "The Bastard, fondly named by her father, had been a persistent son of a bitch to say the lease. 5 years and 3 times that the information on where Renee was staying found its way to him. Three times she was uprooted without word to anyone she had attempted to make friends with. She understood the risk but it didn't make the inevitable isolation any easier to swallow. She was a junior in high school now. Pretending that her name was Teresa Peterson and that she wasn't actively being stalked and hunted like a deer in the crosshairs." },
+        { "type": "p", "text": "She always listened because one slip up meant another move. And she wasn't going to be able to stomach another move. Or maybe it was the fact that she couldn't stomach another scolding from Agent V. His monotone voice took all the fun out of pushing the boundaries." },
+        { "type": "p", "text": "It was supposed to be any normal Wednesday. It was after school and her study group had just finished. She was moving a little slower just to try and absorb a little bit more of the material before she shoved it into her bag and promptly forgot it because the fact that she was hiding always made its way back to the forefront of her mind." },
+        { "type": "p", "text": "\"You, are an extremely difficult girl to find.\" The voice wasn't familiar. But the the way he said it had her heart fluttering like a hummingbird that had been caged. Erratic and unpredictable. She shouldered her backpack and stood there, looking at him." },
+        { "type": "p", "text": "\"Am I hard to find, or are you just that dumb it took you so long?\" She could hear the groan and the internal screaming from Agent V as she stood there. Wanting to shake her, yelling at her to not engage, to run, to do anything but provoke him." },
+        { "type": "p", "text": "But she spent 5 years with her tail between her legs. And if he was going to be dumb enough to confront her when no one was around. Hell she really should've said thank you for making it so easy for her. And that insult was really all it took." },
+        { "type": "p", "text": "Some criminal he was. Ego was softer than fresh bread." },
+        { "type": "p", "text": "For as easy it was to get under this guys skin, what he lacked in resolve he certainly made up in sheer power. Made sense, if he gave her dad a run for her money." },
+        { "type": "p", "text": "He moved before she'd even finished the thought." },
+        { "type": "p", "text": "The first punch came faster than she expected — close range, no windup, like he'd done this a thousand times. She reached for it instead of away from it, fingers brushing his forearm mid-swing, and felt the moment his punch went dead. The momentum just — left. His fist still came at her, but slow, soft, drained of everything that made it dangerous, like watching a video buffer halfway through. It bumped her cheek with the force of a thrown pillow." },
+        { "type": "p", "text": "\"That's new,\" he said, and there was something almost delighted in his voice, like a man unwrapping a present he'd been promised for years." },
+        { "type": "p", "text": "\"Five years of bad rumors and that's the best you've got?\"" },
+        { "type": "p", "text": "He recovered fast, threw a kick low and mean at her ribs. She caught the energy off that one too — not the blow itself, but the push behind it, the force that should've sent her sprawling. His leg arrived where it was aimed but with nothing left to do damage; it just rested there a half-second before he yanked it back, confused, like his own body had betrayed him. Every drop of stolen momentum sank into her chest and pooled there, humming, waiting." },
+        { "type": "p", "text": "He was good. Faster than her on a normal day. But she wasn't fighting him on a normal day — she was unplugging him one swing at a time, and the more she took, the more sluggish he got, his attacks arriving a half-beat behind his own intentions, like he was wading through water only he could feel." },
+        { "type": "p", "text": "Twice he adjusted, tried to close distance fast enough that she couldn't get a hand on him before contact. Both times she felt the air change before he moved — some old instinct sharpened by five years of running — and both times her fingers found him anyway. A wrist. A sleeve. A graze along his knuckles. Enough." },
+        { "type": "p", "text": "\"You're stalling,\" he said, frustration cracking through for the first time." },
+        { "type": "p", "text": "\"I'm patient.\" She wasn't, not really. But five years of running had taught her that the only thing worse than waiting was running out of time to wait." },
+        { "type": "p", "text": "He swung again — a wide, vicious hook meant to end this, all his weight thrown behind it like he could force the issue through sheer mass. She caught the energy clean, drained it before his fist had even finished traveling, and felt the hum behind her ribs finally tip over into too much." },
+        { "type": "p", "text": "She didn't hit him. She didn't need to. She planted her palm against his sternum and gave it all back at once — five years of stolen momentum, his own stolen speed, all of it returning to him in a single instant." },
+        { "type": "p", "text": "He didn't fly so much as detonate backward, hit the dumpster hard enough to buckle the metal, and didn't get back up — not because she'd killed him, but because three ribs and a dislocated shoulder have a way of changing a man's priorities." },
+        { "type": "p", "text": "She was still catching her breath when she heard sirens, and under them, the particular clipped cadence of a voice she'd grown to hate and love in equal, complicated measure." },
+        { "type": "p", "text": "\"Renee.\" Agent V, breathless in a way she'd never heard from him. \"Are you—\"" },
+        { "type": "p", "text": "\"I'm fine.\" She looked down at The Bastard, groaning into the asphalt, very much alive, very much about to be in custody. \"He's not. But he's not dead either, so you're welcome.\"" },
+        { "type": "p", "text": "Agent V didn't answer right away. He just looked at her — really looked, like he was finally allowing himself to believe it was over." },
+        { "type": "p", "text": "\"Pack light,\" he said finally. \"You're going home.\"" },
+        { "type": "p", "text": "She almost laughed. Almost. \"Took you long enough.\"" }
+      ]
+    },
+    {
+      "title": "licensing examinee",
+      "blocks": [
+        { "type": "kv", "rows": [
+          ["NAME", "renee e. jericho"],
+          ["STATUS", "complete"],
+          ["RANKING", "4th overall"],
+          ["COURSE", "HERO track"],
+          ["GRADE", "96% overall"],
+          ["NOTES", "TOP OF HER CLASS · HOSTAGE / RIOT EXPERTISE"],
+          ["HERO LICENSE", "ACTIVE"]
+        ]}
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/1c/5f/7e/1c5f7eb943b7e91ced9be767e26d438c.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/56/62/3a/56623a18a88cf30553e6374c8e4902dd.jpg",
+      "https://i.pinimg.com/736x/39/ce/e1/39cee1b08c89724c26323ef9783e0b6c.jpg",
+      "https://i.pinimg.com/originals/f7/0a/7f/f70a7f65dafa2178f686c10b5ee6c662.gif",
+      "https://i.pinimg.com/736x/87/e9/42/87e9421bf40a0b9bef356384ca775441.jpg"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "nam-hanjae",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=109",
+  "status": "Active",
+  "name": "Nam Hanjae",
+  "alias": "han",
+  "group": "singularity",
+  "ident": {
+    "Age": "26",
+    "Birth Date": "January 9th",
+    "Ethnicity": "korean",
+    "Hometown": "detroit, mi",
+    "Residence": "solis",
+    "District": "city center",
+    "Neighborhood": "bridgeside",
+    "Occupation": "drug runner",
+    "Orientation": "bisexual/romantic",
+    "Reg. Status": "unregistered"
+  },
+  "faceclaim": "choi yeonjun",
+  "twinning": false,
+  "di": "DI-7",
+  "stats": { "power": 75, "speed": 50, "agility": 65, "endurance": 85, "teamwork": 25, "technique": 50 },
+  "deviations": [
+    {
+      "name": "Tactile Telekinesis",
+      "desc": "Hanjae possesses tactile telekinesis, the power to move, manipulate or otherwise interact with matter and energy through mental effort or other means through physical contact. The differences between telekinesis and tactile telekinesis are their distance of influence. Normal telekinetics can move matter and objects from a distance without direct contact with the body; meantime, tactile telekinetics are restricted to manipulating what they're touching.\n\nHanjae can manipulate himself by influencing bodily and limb movements, enhancing physical or mental attributes, generating a telekinetic force-field to defend himself from assaults, flying by levitating himself, and manipulating his matter composition from a molecular, atomic, or subatomic level. Hanjae has complete mastery over themselves, enabling him to withstand being altered by physical forces (gravity, atmospheric pressure, wind, etc.).",
+      "weakness": "The biggest and most obvious drawback to Hanjae's tactile telekinesis is that in order to move an object he does indeed need to touch it. So he is forced to fight within close quarters if he wants to use his oddity for anything other than enhancing and defending himself."
+    }
+  ],
+  "skills": ["Back Alley Fighting", "Parkour", "Endurance Running"],
+  "mods": "pierced ears",
+  "network": [
+    { "name": "KYAING SAN SHWE", "url": "https://devil.jcink.net/index.php?showuser=106", "ship": "Kyhan", "status": "Romantic", "note": "Someone that heard through the dry tone and saw through the bloodied knuckles and saw the blue paint under nails." }
+  ],
+  "hooks": [],
+  "warnings": ["gang activity", "mentions of drugs and drug use", "physical/mental abuse as punishment"],
+  "tagline": ["ACCOUNT № 0417 — NAHM", "Opened: March 2206 · Status: Open"],
+  "freeform": [
+    {
+      "title": "01.09.2209", "meta": "BAL 43,500",
+      "blocks": [
+        { "type": "h", "text": "Birth recorded: Nahm Hanjae. Listed as surety. · Balance: 43,500" },
+        { "type": "p", "text": "Nahm Sung-ho and Mi-kyung came to Detroit with savings that ran out faster than they’d planned. When the banks turned them down, a man from the neighborhood offered them $40,000 to open a laundromat on Warren Ave, on generous terms, with no paperwork. It wasn’t generous. The interest grew faster than the business did, and by the time Hanjae was born, his parents had already missed payments. The organization didn’t send a card. They sent a man to write the baby’s name in the book. Hanjae was in the debt before he could open his eyes. He wouldn’t know for years that he’d been collateral since his first day." }
+      ]
+    },
+    {
+      "title": "11.02.2223", "meta": "BAL 78,500",
+      "blocks": [
+        { "type": "h", "text": "Account called. Debtors unable to pay. Collection completed. · Balance: 78,500" },
+        { "type": "p", "text": "His deviation showed up when he was eight: whatever his hands touched, he could push strength into, starting with his own body. His parents begged him to hide it. They didn’t know it was already in the ledger. For six years they scraped together payments that never touched the principal, until the night the organization stopped waiting. Hanjae was fourteen. They made him watch, so he’d understand what “collection” meant. The next morning, the balance was his, plus the cost of collecting it. Nobody asked whether he agreed. He was a surety, and that was the whole point of having one." }
+      ]
+    },
+    {
+      "title": "07.19.2225", "meta": "BAL 75,500",
+      "blocks": [
+        { "type": "h", "text": "Attempted departure. Recovered at Greyhound terminal. · Balance: 75,500" },
+        { "type": "p", "text": "He saved for eighteen months: crumpled bills from courier runs, hidden in a hollowed-out shoe. He bought a ticket to anywhere and made it as far as the station platform. They knew his routes better than he did. He spent four days chained in a basement with no food and no water, long enough to learn the lesson they meant to teach: there is nowhere the ledger can’t follow. The recovery was billed to his account. Six months later they moved him across the country to Solis, California, partly for work and partly to make sure he had nobody left to run to." }
+      ]
+    },
+    {
+      "title": "05.22.2228", "meta": "BAL 91,000",
+      "blocks": [
+        { "type": "h", "text": "Product lost, Halcyon run. Correction administered (empath). · Balance: 91,000" },
+        { "type": "p", "text": "Solis suited him. He was thin and fast, and his deviation let him take rooftops and fire escapes like they were sidewalks, so he became the organization’s best runner between Solis and Halcyon. Then a run went wrong and $18,000 of product disappeared. This time they didn’t use fists. They brought in an Empath, who reached into him and pulled every emotion up at once, then left it all wrung out. Something in him never came back right. He can’t regulate it now. Feelings either don’t come through or come through flat, and people read him as cold when he isn’t trying to be anything at all. The ledger calls it effective. They charged him for the Empath’s time too." }
+      ]
+    },
+    {
+      "title": "10.11.2234", "meta": "BAL 84,964",
+      "blocks": [
+        { "type": "h", "text": "Items seized from residence: paints, brushes, 4 canvases. · Credit: 36 · Balance: 84,964" },
+        { "type": "p", "text": "These days Hanjae is muscle as much as he’s a runner. Nobody looks at a skinny guy and expects him to put a man through a wall, and the organization makes good money off that mistake. He’s learned to fight in alleys and to take a beating when one comes down from above, and those come often enough that the unlicensed medical bills are a regular line in his account. Twelve years of work have barely moved the number. The one thing that was ever his was a corner of his apartment with canvases stacked face-to-the-wall, mostly painted in blue. They found it during a routine check and took all of it, worth $36 to them. The account remains open." },
+        { "type": "note", "text": "Balance carried forward: 84,964" }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/1200x/15/be/ac/15beac49dd4b392b7ccfe7741e4da4a7.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/2e/96/8a/2e968a521594ba368cf870b912d36280.jpg",
+      "https://i.pinimg.com/736x/39/ba/e7/39bae7d16506f37a68aafa1d04e719b6.jpg",
+      "https://i.pinimg.com/1200x/69/8e/3c/698e3cb70ef131188cdd3e01b1cfc666.jpg",
+      "https://i.pinimg.com/736x/97/77/5c/97775c5f79bd421412f987b0b89d7d8b.jpg"
+    ]
+  }
+}

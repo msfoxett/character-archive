@@ -1,0 +1,99 @@
+{
+  "id": "kang-woojin",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=110",
+  "status": "Active",
+  "name": "Kang Woojin",
+  "alias": "Jin",
+  "group": "red dwarf",
+  "ident": {
+    "Age": "28",
+    "Birth Date": "November 10",
+    "Ethnicity": "Korean",
+    "Hometown": "Busan, SK",
+    "Residence": "halcyon",
+    "District": "veridian heights",
+    "Neighborhood": "the maw",
+    "Occupation": "head financial analyst @ kang enterprises",
+    "Orientation": "gay",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "lee tae-min",
+  "twinning": false,
+  "di": "DI-2",
+  "stats": { "power": 25, "speed": 25, "agility": 25, "endurance": 25, "teamwork": 50, "technique": 25 },
+  "deviations": [
+    {
+      "name": "Panmnesia",
+      "desc": "Woojin has the ability to recall every day of his life in perfect detail. The smells, sights, sounds all recall perfectly in his head like he's watching a movie. He can do so without needing any specialized memorization techniques.",
+      "weakness": "There is no off button, Woojin remembers the worst of the worst with no way of forgetting. Early on it was manageable but as trauma's have begun to build his mental stability is wavering. He is in the early stages of going clinically insane because of a deviation he can not turn off."
+    }
+  ],
+  "skills": ["mathematically inclined", "high iq", "photographic memory", "hiding behind a smile"],
+  "mods": "",
+  "network": [
+    { "name": "Kang Isuel", "url": "https://devil.jcink.net/index.php?showuser=19", "ship": "", "status": "Familial", "note": "\"i'm sorry i can't make you forget. i can't forget either. i wish we both could. but i want you to forget first.\"" },
+    { "name": "Kang Jiho", "url": "https://devil.jcink.net/index.php?showuser=22", "ship": "", "status": "Familial", "note": "\"you remind me so much of atlas. holding the world up entirely on your own. i want to help you hold it. but how long would i be able to last?\"" },
+    { "name": "JIRAYU CHANNARONG", "url": "https://devil.jcink.net/index.php?showuser=22", "ship": "jirajin", "status": "Romantic", "note": "\"its been a long time since ive found something worth remembering. if i could pick through all things i'd forget, i'd never want to forget you.\"" }
+  ],
+  "hooks": [],
+  "warnings": ["death", "mental instability", "mental health", "eluding to human experimentation"],
+  "tagline": ["for a man who can't forget", "he's losing more and more of himself"],
+  "freeform": [
+    {
+      "title": "jasmin patchouli and tonka beans.",
+      "blocks": [
+        { "type": "h", "text": "arcanum for women · $5,500 a bottle" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/fd/1e/f0/fd1ef0783fa004e2c62068e235f1e36c.jpg" },
+        { "type": "p", "text": "it was all his mother wore. he was sure the bottle was where most of the expense came from. it sat on her vanity like a carved piece of ancient amber wrapped in gold and inlaid with diamonds. but the scent was what he remembers most vividly. she always wore it with that smile that woojin learned meant something good had happened. she'd always spritz herself, he'd remember always watching her do it. she'd hug him shortly afterwards and the scent was always there." },
+        { "type": "h", "text": "jasmin patchouli and tonka beans." },
+        { "type": "p", "text": "to woojin that was the scent of happiness." }
+      ]
+    },
+    {
+      "title": "pennies and wet concrete.",
+      "blocks": [
+        { "type": "quote", "lines": ["no.", "no!", "NO!"] },
+        { "type": "p", "text": "the scent of over oxidized pennies clung to his skin as he squeezed the wound. it mixed with the petrichor and wet concrete smell. but the smell of the blood was all that filled his nose as he stared down at his friend. he squeezed tighter, trying to stem the flow. it was no use. his friend grew cold under hand. its not until later he finds that he'd cut himself squeezing the knife in his friend too hard." },
+        { "type": "h", "text": "death" },
+        { "type": "p", "text": "it smells like pennies and wet concrete." },
+        { "type": "quote", "lines": ["done something", "said something", "i did nothing"] },
+        { "type": "p", "text": "he already knows things won't leave him. they haunt him like a series of ghosts that all have different faces and names. all trailing behind him, yelling at him for not doing enough, for doing to much, for doing anything at all. and he hates that one of those faces is now his brother." }
+      ]
+    },
+    {
+      "title": "musky amber, smokey pine, with tart bergamot.",
+      "blocks": [
+        { "type": "p", "text": "when woojin turns around he sees his brother's face. not the one that smiles that he also remembers. but the one that looks like a ghost of himself. and the soul that inhabits his body isn't his. he stood in the door way of that hospital room for too long and not long enough. the smell he remembers is masked by the smell of loss." },
+        { "type": "p", "text": "he apologizes every single night. \"m'sorry isu, i should've stopped it.\"" },
+        { "type": "quote", "lines": ["i dare not forget this", "remembering is my punishment", "don't tell them", "tell them nothing", "absolutely nothing"] },
+        { "type": "p", "text": "sleep comes when he feels dead. dreamless type of unconsciousness his body drags him to when the delirium is too much. when he can't tell the real faces from the faces of his memories. when he just sits there and stares past the faces, the words they say, into the spaces between everything because it just plays like a movie reel that's broken and runs over and over and over..." }
+      ]
+    },
+    {
+      "title": "ebony wood with dark peony, hinted by black lacquer",
+      "blocks": [
+        { "type": "p", "text": "even the shadows that woojin had grown up with carried the smell because they were as much jiho as jiho himself. and they are the only things he knows are real. the blood covered face of his friend clearly couldn't be. he knew he was dead. but the lurking creature that has a form so fluid he can't tell if its liquid or smoke?" },
+        { "type": "p", "text": "its always jiho." },
+        { "type": "quote", "lines": ["for a man who can't forget", "he's losing more and more of himself"] },
+        { "type": "img", "src": "https://i.pinimg.com/736x/69/70/8a/69708a540fe82e145a7c865dd7175576.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/d8/28/4e/d8284ea719e72ca4f410c5e0f5f77444.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/1200x/77/40/9c/77409c2cc6367f9ab3601a33a142ce61.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/1200x/3a/a1/ff/3aa1ffd78654f57ea97ddd462eac89f1.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/7d/ce/57/7dce579287beb6f9cbf09cec4392ae68.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/f9/1b/4d/f91b4d6e04bafe8a442ba288b34b69da.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/1200x/35/15/b6/3515b689d9c78f0bd48f15c46cd1ab3f.jpg" },
+        { "type": "img", "src": "https://i.pinimg.com/736x/71/74/9d/71749da8a2990a6501657ac07fbbe746.jpg" }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/db/ed/55/dbed553835663b4aaa9e95ea9e71f46f.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/a2/2c/9e/a22c9e6736d9799e4e20975a70b5c75b.jpg",
+      "https://i.pinimg.com/736x/03/81/5d/03815dd33206e0c2469a8e5b1a1ed162.jpg",
+      "https://i.pinimg.com/1200x/09/ca/72/09ca72e24b46aced537bbfd271adae29.jpg",
+      "https://i.pinimg.com/1200x/d4/d5/e3/d4d5e37f8416f38c228522a251ff2c94.jpg"
+    ]
+  }
+}

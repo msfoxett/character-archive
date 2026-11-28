@@ -1,0 +1,124 @@
+{
+  "id": "jeong-sooyun",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=103",
+  "status": "Active",
+  "name": "Jeong Sooyun",
+  "alias": "Prism",
+  "group": "white dwarf",
+  "ident": {
+    "Age": "26",
+    "Birth Date": "November 18",
+    "Ethnicity": "South Korean",
+    "Hometown": "daejoon, south korea",
+    "Residence": "halcyon",
+    "District": "veridian heights",
+    "Neighborhood": "the maw",
+    "Occupation": "assassin",
+    "Orientation": "asexual/romantic",
+    "Reg. Status": "unregistered"
+  },
+  "faceclaim": "hwang yeji",
+  "twinning": false,
+  "di": "DI-6",
+  "stats": { "power": 100, "speed": 50, "agility": 50, "endurance": 75, "teamwork": 50, "technique": 100 },
+  "deviations": [
+    {
+      "name": "photokinesis",
+      "desc": "sooyun has the ability to create, absorb, manipulate, attract and repel photons to disburse or condense light that is on the visible spectrum. when she condenses it can become a solid construct that can be used as a weapon. she has to be holding the construct for it to stay solid. when she disburses the photons the area grows dim. makes her less noticeable and she uses it to keep herself concealed. with enough concentration she can make her self slightly invisible but it takes a lot of concentration.",
+      "weakness": "she can create small amount of light but its nothing substantial. its no brighter than a dim flashlight but its enough to see well enough in the dark. her light does produce heat and anyone who isn't resistant to it will be burnt. but with out her ability she does get very cold. her body requires the absorption of photons to maintain a steady body heat."
+    }
+  ],
+  "skills": ["master marks man", "hand to hand combat", "distraction tactics"],
+  "mods": "pierced ears",
+  "network": [
+    { "name": "jeong soomin", "url": "https://devil.jcink.net/index.php?showuser=26", "ship": "", "status": "Familial", "note": "twin brother and the one that lacks the moral compass she has" }
+  ],
+  "hooks": [
+    { "title": "white lotus", "text": "Sooyun was first raised in a box, she was then raised by the white lotus. Trained in order to pay off a debt she learned to find enjoyment in the skills she was given. She's made 'friends'(as she loosely calls them) that she converses openly about work." },
+    { "title": "The First Friend", "text": "Two years ago Sooyun made a friend that is not connected to her life as an assassin. They are a friend that has taught her more than any of the instructors could at the White Lotus about real life. She purposefully keeps them separate from her other life as a means of feeling even a hint of normalcy." }
+  ],
+  "warnings": ["human captivity", "hit organization", "mentions of death and murder"],
+  "tagline": [],
+  "freeform": [
+    {
+      "title": "the journal", "meta": "thirteen years",
+      "blocks": [
+        { "type": "p", "text": "I don't know what I'm supposed to write. Someone said just write what's true, but everything is true, I don't know where to start." },
+        { "type": "p", "text": "Someone gave me this. That's true. A blank book, all these empty pages, and no one told me what has to go on them. I kept turning it over in my hands trying to find the part that tells me the rules. There isn't one. I checked twice." },
+        { "type": "p", "text": "I've never had something that was only mine before. Not like this. Not something with nothing already written in it, waiting for me to be the first thing that happens to it." },
+        { "type": "p", "text": "It's the color of nothing. They said cream. I don't know why that's a word for a color, cream isn't nothing, but it felt right anyway, close enough to blank that it counts." },
+        { "type": "p", "text": "I don't know what I'm going to put in this. I think I want to put in everything. Every ordinary thing, the kind of thing no one would think to write down because it happens to them all the time and it means nothing. I want it to mean something. I want a record that I was here and I noticed things and I chose things, even small things, even nothing things." },
+        { "type": "p", "text": "I'm going to start tomorrow. Today I just wanted to hold it and know it was mine." }
+      ]
+    },
+    {
+      "title": "the first snow", "meta": "fourteen years",
+      "blocks": [
+        { "type": "p", "text": "It was snowing today, and I stood in it." },
+        { "type": "p", "text": "They call it snow. I read about it in the books we had back home — it feels strange calling it that now, but isn't that what you call the place you were raised? There's nothing I remember beyond those concrete walls." },
+        { "type": "p", "text": "I put my hand out flat, the way I remembered from a photograph once. It looked soft where it was falling, but where it had already gathered, on the windowsill, on the back of my hand, it was sharp in the way cold things are. It burned the longer it sat there, until it went numb, and I remember thinking, so that's what that is. Like I'd been given the answer to something I hadn't known I was owed." },
+        { "type": "p", "text": "It was quiet, too. The way it swallowed sound out of the air was nice. It just fell because that's what it's supposed to do, no one deciding when it started or when it stopped. Some people apparently hate it. I'm still not sure how I feel about it, I've never been fond of the cold." },
+        { "type": "p", "text": "No one came to get me. I kept waiting for someone to say my name the way they used to, the way that meant time to go back in, and no one did. I had to keep reminding myself of that. I could've stayed as long as I wanted. I still don't know how long that would have been." },
+        { "type": "p", "text": "My hands went numb and I didn't move them into my sleeves. I think I was doing that on purpose." },
+        { "type": "p", "text": "But it was pretty. When the light caught it, it sparkled a little, and I liked that. I probably could have stood there until it stopped on its own." },
+        { "type": "p", "text": "I might go back out tomorrow, if it's still falling." }
+      ]
+    },
+    {
+      "title": "the first hit", "meta": "sixteen years",
+      "blocks": [
+        { "type": "p", "text": "Tonight was my first one." },
+        { "type": "p", "text": "They told me last night, not asked. There wasn't really a version where I could have said no, not because anyone would have hurt me for it, I don't think, but because I don't know how to be given something without paying for it. I wanted to earn my place here. I think I mistook that for wanting to do it." },
+        { "type": "p", "text": "They gave me the rifle I've trained on for months and told me the window I had and the mark I was looking for and nothing else. No name. I didn't ask for one." },
+        { "type": "p", "text": "Rooftop, eleven stories, forty minutes of waiting before he ever came into view. I remember the waiting more than anything else, how still I had to be, how loud my own heartbeat felt, in a way it never has in training, back when it was only ever targets that couldn't look back. Then he was there, and I wasn't scared anymore, which surprised me more than the shot did. One line, clean. He went down before the sound caught up to it." },
+        { "type": "p", "text": "Someone drove me back. I don't remember what we talked about, if anything. The city looked different through the window than it had on the way there, like it belonged to me a little now, in some small, ugly way." },
+        { "type": "p", "text": "I didn't feel what I thought I would. I kept waiting for it the whole way back and it never came. Instead there's just this quiet, steady feeling, like something in me was finally used for what it was built for." },
+        { "type": "p", "text": "I don't know what that says about me. I'm not going to try to decide tonight." }
+      ]
+    },
+    {
+      "title": "the fireworks", "meta": "eighteen years",
+      "blocks": [
+        { "type": "p", "text": "I saw fireworks tonight for the first time." },
+        { "type": "p", "text": "I heard them before I saw them, and for one full second my body did something old, went still, found the nearest doorway, started counting the gap between the sound and whatever came after it. Then the sky opened up in red and gold and I remembered I wasn't supposed to be counting anything. I just stood there instead, feeling stupid for how fast my hands had gone cold." },
+        { "type": "p", "text": "They're loud in a way that doesn't warn you first. I didn't expect that, I thought there'd be a moment before, a window, the way there always is when the sound means something is ending. There wasn't one. Just light, and then noise arriving late behind it, the same way the shot always arrives after the fall if you're far enough away. I know that gap. I've never liked knowing that gap the way I know it." },
+        { "type": "p", "text": "But no one around me flinched. Kids were pointing. Someone laughed. I watched them more than I watched the sky, honestly, trying to understand how a sound like that could sit in a chest and not mean anything was over." },
+        { "type": "p", "text": "By the third or fourth one I stopped counting. I don't know exactly when. I just noticed my hands weren't cold anymore and that I was smiling, actually smiling, at a color breaking apart in the sky like it was something to want and not something to survive." },
+        { "type": "p", "text": "I think I liked it. I think I liked it more once I let myself stop treating it like something to read for information." },
+        { "type": "p", "text": "I want to see them again. I want to see them again and not flinch even once." }
+      ]
+    },
+    {
+      "title": "the freedom", "meta": "twenty-two years",
+      "blocks": [
+        { "type": "p", "text": "It's paid. Has been for a few days now. I keep saying that to myself like it'll eventually feel like something." },
+        { "type": "p", "text": "They asked if I wanted this one anyway. Not told, asked. I noticed that. I don't think I've ever been asked before, not really, not in a way where the answer could actually have been no and nothing would have happened to me for it." },
+        { "type": "p", "text": "I said yes before I'd even thought about it. That's the part I keep sitting with tonight. There wasn't a second where I checked whether I wanted to or whether I was supposed to want to, they've stopped being two different questions somewhere along the way and I didn't notice it happening." },
+        { "type": "p", "text": "Same rooftop I've used before, or one close enough to it that it didn't matter. Same waiting, same stillness, same heartbeat gone loud and then quiet again once he was in view. One line, clean. Nothing about the shot itself was any different than it's ever been." },
+        { "type": "p", "text": "But walking back tonight I kept waiting for it to feel different, the way I used to wait for the guilt that never came after the first one. And instead what I found was, I wanted to do it again. Not because anyone's going to ask me to. Because I wanted to, plainly, the way I want fireworks again, the way I wanted the snow to keep falling. No one owns that want but me now." },
+        { "type": "p", "text": "I don't know if that should scare me. I think it should. I think I'm still the person who believes we don't have to be what they made us, and I believe that just as much tonight as I did yesterday. I just also, apparently, love this. Both of those things are true at the same time and I've decided I'm not going to spend tonight trying to make them not be." }
+      ]
+    },
+    {
+      "title": "the friend", "meta": "twenty four years",
+      "blocks": [
+        { "type": "p", "text": "I think I have a friend now. I've been turning that sentence over for an hour trying to decide if it's true and I think it is." },
+        { "type": "p", "text": "I don't know exactly when it started. That's strange to me, everything else in my life so far has a clear beginning, a first minute I could point to and say that's when it started. This one just sort of happened while I wasn't watching for it, which might be the whole reason I trust it." },
+        { "type": "p", "text": "We talk about nothing. That's the part I didn't expect to like so much. No debt being discussed, no window, no mark, no plan. Just, what we ate, something stupid that happened on the walk over, whether the rain was going to hold off. I keep waiting for the conversation to turn into something useful and it never does and I've started to understand that not turning into something useful is the whole point." },
+        { "type": "p", "text": "I noticed myself doing the thing I do, reading exits, reading hands, reading whether someone's telling the truth by how still they go before they answer, and I made myself stop, on purpose, because I didn't want to know those things about this person. I wanted to just sit there and not be checking anything for once." },
+        { "type": "p", "text": "I don't think they know what I am. Not really. I don't know what I'll do when that becomes a problem, and I think it will, eventually, the way everything does. But tonight I didn't think about that until just now, writing it down, and for a few hours before that I was only ever just a person having a conversation with another person, and I didn't know how much I wanted that until I had it." },
+        { "type": "p", "text": "I want to see them again too." }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/58/8e/db/588edb28fb0914e11beace1cb9b443a1.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/df/53/e9/df53e96e7aa17246fcf43f84981c8406.jpg",
+      "https://i.pinimg.com/736x/4c/12/d2/4c12d2acb536e5ef40e5f1b955bcf778.jpg",
+      "https://i.pinimg.com/1200x/77/ad/81/77ad81d2a695d281d0a38c86d3b7bee4.jpg",
+      "https://i.pinimg.com/736x/08/4a/c6/084ac6d9962e27a4948135ffb8f44bda.jpg"
+    ]
+  }
+}

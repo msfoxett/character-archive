@@ -1,0 +1,92 @@
+{
+  "id": "oliver-cheong",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=4",
+  "status": "Active",
+  "name": "Oliver Cheong",
+  "alias": "ollie",
+  "group": "yellow dwarf",
+  "ident": {
+    "Age": "21",
+    "Ethnicity": "korean american",
+    "Hometown": "the maw",
+    "Residence": "halcyon",
+    "District": "greenwich",
+    "Neighborhood": "the maw",
+    "Occupation": "student/intern",
+    "Orientation": "bisexual/romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "kang yeosang",
+  "twinning": false,
+  "di": "DI-4",
+  "stats": { "power": 65, "speed": 75, "agility": 75, "endurance": 100, "teamwork": 45, "technique": 35 },
+  "deviations": [
+    {
+      "name": "Energy Transduction",
+      "desc": "Ollie has the ability to absorb acoustic sound waves(decibels, vibrations, and vocalizations) and convert the energy's frequency directly into photons.",
+      "weakness": "He has to be able to hear or feel the sound or vibrations in order to absorb and convert. So if he's left deaf and unable to touch he's essentially got no way of using his abilities."
+    },
+    {
+      "name": "Photokinesis",
+      "desc": "With the photons his body creates he can morph them into physical constructs such as shields, weapons, or even small platforms that he can step on. He can also create concentrated blasts of pure light that are hot and will burn on impact.",
+      "weakness": "Solidifying the photons takes the most amount of concentration and he doesn't usually try to do that. He sticks with blasts and flash bangs especially if its on his left side, because he's already blind on that side."
+    },
+    {
+      "name": "Bioluminescenes",
+      "desc": "Ollie will produce a glow that seems to come from within. His skin will begin to have this iridescent effect almost like its translucent. The sound of people talking will generate a soft glow that is all but impossible to notice unless he's in the dark.",
+      "weakness": "The strength of the glow fluctuates in brightness and color depending on the volume of the surrounding noise."
+    }
+  ],
+  "skills": ["photograph", "singing", "hand to hand combat(still honing)", "following direction"],
+  "mods": "sibling tattoo - sun, eyebrow piercing",
+  "network": [
+    { "name": "Beck", "url": "https://devil.jcink.net/index.php?showuser=9", "ship": "boliver", "status": "Familial", "note": "Older brother" }
+  ],
+  "hooks": [
+    { "title": "cheering for the underdog", "text": "a rag tag group of people who didn't quite make the cut." }
+  ],
+  "warnings": ["mentions of child abuse", "physical disfigurement", "alcoholism"],
+  "tagline": ["oh brother, we go deeper than the ink", "beneath the skin of our tattoos", "you're my brother and i love you, that's the truth"],
+  "freeform": [
+    {
+      "title": "the shield",
+      "blocks": [
+        { "type": "img", "src": "https://i.pinimg.com/1200x/ba/dc/75/badc7505d20b294833e7a16b05d8f0bd.jpg" },
+        { "type": "p", "text": "Life where they lived was never easy. But that was just life living in Solis wasn't it? It wasn't a choice they made to live there. It was a choice they inherited a long long tie ago. An inheritance that Oliver never really wanted. But he was dealt the cards from the day he was born and he was going to have to figure it out. One way or another. He had nothing to complain about, even after their father left and it was just the three of them." },
+        { "type": "p", "text": "Ollie wasn't blind to it, their mother was not kind nor forgiving. But his brother loved him enough to put himself between that unkindness for as long as he could. And Ollie had the forthwith to do everything he could to stay out of the way. So he became a quiet child. Never speaking unless spoken to, doing exactly as he was told when he was told to do it. Anything to lessen the burden." },
+        { "type": "p", "text": "But then it was just the two of them. And Ollie no longer had his shield." }
+      ]
+    },
+    {
+      "title": "the house was awake with shadows and monsters",
+      "blocks": [
+        { "type": "quote", "lines": ["the house was awake with shadows and monsters", "the hallways they echoed and groaned"] },
+        { "type": "p", "text": "There was an ebb and flow to the way he learned to live. Akin to how he did before. Staying quiet and listening well enough to keep out of trouble. But even then that wasn't always enough. He'd fallen victim to that same closet a few times. But it was never dark when he was in it. If only because his body provided that one single bit of solace. Glowing keeping the unseen monsters away." },
+        { "type": "p", "text": "Reprieve found in the nights that his mother just didn't come home. Watching what he could on TV, texting Beck without flinching at the slightest sound. He dreamed of days where he wouldn't have to worry about the woman he felt like he had to call mother by simple principle. He promised, swore to himself. If his mother didn't kick him out at 18, he'd run until his feet bled." }
+      ]
+    },
+    {
+      "title": "Hello, yes this Nurse Rojas",
+      "blocks": [
+        { "type": "note", "text": "Hello, yes this Nurse Rojas, am I speaking with Beck Cheong?" },
+        { "type": "p", "text": "The pain was all he could remember. The searing touch of her palm pressed over the left side of his face when she had caught him with his bag of things. The thud echoed in his head and he couldn't tell if it was the bag hitting the floor or his knees as he clutched his face. Then, he was in the hospital, or, the best thing Solis could call a hospital. The ceiling looked like it was wet and covered in mildew and it smelled just the same. His head throbbed, his vision blurry until he tried to focus through his left eye." },
+        { "type": "p", "text": "Black. It was all black." },
+        { "type": "p", "text": "The bandages, he told himself, it was the bandages. But the look on Beck's face when he asked how bad it was. That eyes was only going to be seeing black for the rest of his life." },
+        { "type": "p", "text": "Their mother was put away on 1st degree assault with intent to inflect bodily harm with a deviation. A good few years behind bars and mandated rehab during her stay. Ollie didn't care though because it didn't bring his sight in his left eye back. He could cover it with contact lenses, touch up the scars with make up. But nothing would bring it back." },
+        { "type": "p", "text": "Nothing could bring back his chances of being able to get into the Hero Major. He'd even tried, and wasn't even able to get past the physical. Hell they didn't even do the damn physical. They just saw 'blind in left eye' and threw out his entire application." },
+        { "type": "p", "text": "He works with a bunch of nerds(he says lovingly) in the hero support division. Why they slotted him here he didn't know. He didn't bother to ask. He liked the people enough and he figured at least he could try and make a difference, maybe?" },
+        { "type": "quote", "lines": ["home, a place where i can go", "to take this off my shoulders", "someone take me home"] }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/1200x/02/d3/72/02d372dba1f7622beee636b6cfca26a4.jpg",
+    "tiles": [
+      "https://i.pinimg.com/1200x/e0/a3/b5/e0a3b58daf81ed2884a91ee2e71c4a6f.jpg",
+      "https://i.pinimg.com/736x/62/d2/eb/62d2eb22c9b218a341098b4b74672bed.jpg",
+      "https://i.pinimg.com/736x/15/30/d8/1530d846b05f97d66932276a97b38fca.jpg",
+      "https://i.pinimg.com/736x/c0/ae/df/c0aedfcf8fc772aedb709c766269a34b.jpg"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "dang-ji-dae",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=6",
+  "status": "Active",
+  "name": "Dang Ji-dae",
+  "alias": "terabyte/JD",
+  "group": "helix",
+  "ident": {
+    "Age": "26",
+    "Birth Date": "august 20",
+    "Ethnicity": "korean american",
+    "Hometown": "halcyon, ca",
+    "Residence": "solis",
+    "District": "city center",
+    "Neighborhood": "the tangle",
+    "Occupation": "Hero Support - Development",
+    "Orientation": "Demipan sexual & romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "jeong yunho",
+  "twinning": false,
+  "di": "DI-4",
+  "stats": { "power": 85, "speed": 30, "agility": 20, "endurance": 50, "teamwork": 75, "technique": 90 },
+  "deviations": [
+    {
+      "name": "Electrokinesis",
+      "desc": "The ability to absorb, discharge and generate an electrical current. His body is resistant to voltages as high as 300v with little to no ill side-effects.",
+      "weakness": "Over exertion causes flare ups in his asthma making him short of breath. Discharging voltages over 500v causes diminishing cognitive functions leaving him 'stupid' for a short amount of time."
+    },
+    {
+      "name": "Technopathy",
+      "desc": "The ability to perceive, interface with technological objects such as electronic machinery, signals and hardware. He can also receive and transmit data from one machine to another with his own body like a data cable. JD is automatically connected to most electronics within a 2ft radius due to his electrokinesis.",
+      "weakness": "If he is not emitting an electromagnetic field he is not connected to anything and requires touch to use his abilities. He is unable to move his body when he is physically connected to a machine especially if he's moving and searching through data."
+    },
+    {
+      "name": "Technokinesis",
+      "desc": "The ability to physical manipulate machinery and electronics. Its like a very specific form of telekinesis that only allows him to move and manipulate most type of machinery.",
+      "weakness": "The machinery has to be powered with electrical energy moving through it. He can usually bypass this issue by powering items himself. But this drastically limits the amount of things he can move."
+    }
+  ],
+  "skills": ["cyber secuity", "code"],
+  "mods": "none",
+  "network": [],
+  "hooks": [],
+  "warnings": ["familial death", "poverty"],
+  "tagline": ["pro heroes killed in vengeful homicide", "after released criminal gains access to confidential personal information"],
+  "freeform": [
+    {
+      "title": "fig. 01",
+      "blocks": [
+        { "type": "img", "src": "https://i.pinimg.com/1200x/ef/d7/d7/efd7d75c42b05e3c3b260446825f68e1.jpg", "alt": "two pro hears lost their lives after a criminal they put away gained their address" },
+        { "type": "h", "text": "fig. 01 — two pro hears lost their lives after a criminal they put away gained their address" },
+        { "type": "p", "text": "Two heroes killed after a criminal they put away years ago some how obtained their personal information. Information that the UHA swears is under lock and key. UHA refuses to comment on how this information could have been leaked. And swears its doing everything they can to prevent further incidents in the future." }
+      ]
+    },
+    {
+      "title": "AGE 12",
+      "blocks": [
+        { "type": "p", "text": "A Criminal breaks into his family home during summer break. Seeking revenge after JD’s parents rightfully locked them up. He killed both JD’s mother and father. Sparing no mercy to make sure that they suffered just as the criminal did. Said Criminal did not get to finish the job after Police and his Older Brother arrived leaving JD as the sole witness to the crime. Unfortunately JD’s newly manifested ability while weak still caused an electrical fire that quickly spread and destroyed a good amount of evidence that prevented from confirming the identity of his parents killer." },
+        { "type": "p", "text": "JD struggles to cope with survivors guilt, knowing that his parents killer got away because of him no matter how many times he is told other wise. Therapy helps and is a long term commitment as he makes strides both forwards and backwards towards “coming to terms”. He meets the Hwang family while in high school after needing to be carried to the nurse by Hwang Kang-Dae after gym class leaves JD suffering from a sever asthma attack." }
+      ]
+    },
+    {
+      "title": "AGE 18",
+      "blocks": [
+        { "type": "p", "text": "JD enters university in hopes of getting into hero work. A dream that is quickly demolished by his severe asthma, failing to meet the minimum requirement for physical health. But he doesn’t give up and quickly takes up courses to work in the support and hero technology sectors in order to provide equipment to keep heroes such as his Brother and Sister safe." },
+        { "type": "p", "text": "JD excels in all of his classes, easily double majoring in hero technology production and cyber security. His abilities also giving him a natural upper hand. Power Control and Utilization classes allowed him to expand on his control of technology and the voltage in which he could absorb and discharge. But the side effects did not ease as the Lichtenberg figures like bruises continued to grow in size and his “short circuited” periods grew longer." },
+        { "type": "p", "text": "While in university JD meets Ya Seung-Su ; universities football team running back. One poorly aimed toss leads to yet another visit to the university nurse but not for a reason that the nurse is used to seeing JD for. Considered the most unlikely friend for JD to ever make. But is thankfully saved the embarrassment of another bridal carry with a piggyback ride to the nurse. Concussion free Seung becomes yet another regular in JD’s life." }
+      ]
+    },
+    {
+      "title": "AGE 23-25",
+      "blocks": [
+        { "type": "p", "text": "JD gains an internship within the UHA and later, after graduation, a job working in the Hero Technology and Support division creating and maintaining technology that aids heroes with amplifying their abilities or making them easier to control. This does eventually include working with his brother and sister in law." },
+        { "type": "p", "text": "During a rare occasion that he is sent out to patrol with his brother Tonka and Marley he is caught in the crossfires of what he will later learn was a large scale hit operation to take out not only his brother and sister in law but also himself. He remembers very little visually but the sounds of his brother choking on his own blood and the faint screams of Marley plague him after he awakes in the hospital." },
+        { "type": "note", "text": "Again; the only survivor." },
+        { "type": "p", "text": "Corruption and his brother’s discovery of it had been Tonka and Marley’s ultimate downfall. JD knew they knew, knew that in the end that was why they died and that was why they had done what they could to stop him from dying. He wished he hadn’t, he wished he had been put 6’ under with them the day of their funeral. Especially since he was technically only burying one full casket. The other empty with Marley’s body never being recovered." },
+        { "type": "p", "text": "His hours at work were cut, mere weeks before the incident leaving him unqualified for full-time benefits. Missing the mark by a mere fucking 3 hours a week. No health insurance, and his all his remaining PTO was drained within the first 2 weeks of recovery at the hospital. He had to sell the home Tonka had bought for them just to cover the funeral. He was still shouldered with 25% of Tonka’s hospitalization and 100% of his own." },
+        { "type": "p", "text": "That wasn’t the worst of it; the UHA Division Director had been the one behind all of it. His cut hours, his sudden assignment to be on patrol that day, and for organizing the hit. He spends the next few months couch rotting in Kang’s home before removing and distancing himself. Sleeping where ever he can so he stops being a burden on Kang." }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/cb/55/ca/cb55ca645d365677a1e5ed2462abb50f.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/c7/16/a1/c716a19320a81429e7886dc20ac6606e.jpg",
+      "https://i.pinimg.com/736x/d9/a0/0c/d9a00c037d7c58501d9734dee1e4adc6.jpg",
+      "https://i.pinimg.com/originals/b8/4d/92/b84d92717fcc960e1f6aae241993b3c7.gif",
+      "https://i.pinimg.com/736x/f1/5d/f3/f15df3263b5f8a8a33619e93a18d51c7.jpg"
+    ]
+  }
+}

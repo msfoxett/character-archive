@@ -1,0 +1,88 @@
+{
+  "id": "everett-noe",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=7",
+  "status": "Active",
+  "name": "Everett Noe",
+  "alias": "Darkhorse / Ev",
+  "group": "white dwarf",
+  "ident": {
+    "Age": "21",
+    "Birth Date": "March 8th",
+    "Ethnicity": "Korean American",
+    "Residence": "halcyon",
+    "District": "city center",
+    "Neighborhood": "the maw",
+    "Occupation": "personal assistant",
+    "Orientation": "bisexual/romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "jung wooyoung",
+  "twinning": false,
+  "di": "DI-4",
+  "stats": { "power": 65, "speed": 65, "agility": 75, "endurance": 50, "teamwork": 45, "technique": 50 },
+  "deviations": [
+    {
+      "name": "Empathy - Fear Focused",
+      "desc": "Everett has the ability to manipulate the feelings of fear within the human mind. He can do so via direct eye contact or for the most potent effect, via touch. He can instill the vaguest prickle on the back of someone's neck to near heart stopping waking night terrors.",
+      "weakness": "Early on Everett wasn't resistant to the fear. He remembers the feelings, the way his own heart raced. He has nightmares sometimes from the things he's seen. Most of them unintentional because all it takes it a loss of focus and direct eye contact."
+    },
+    {
+      "name": "Apathetic Persona",
+      "desc": "When Everett uses his ability there's a change in him. His amygdala stops working. There is no more fear responses. No more fight or flight. Actually, he becomes this 100% apathetic being who doesn't feel much of anything. Doctors had thought it was simply his brain shutting down emotion receptors in the brain to protect from the empathy. Which is part of it. But it has also developed into an entirely separate personality.",
+      "weakness": "Everett fights this personality on the regular since it has become a more prominent being in his life. Quietly judging him from the back of his mind about everything he does. Therapy helps him, but this persona refuses to come out and speak with his therapist. So there's a lot of tension that is internalized."
+    }
+  ],
+  "skills": ["Gun handling skills", "marksman", "hand to hand combat"],
+  "mods": "Tattoo on the nape of his neck, tattoo on his forearm, tattoo on his side, tattoo on this thigh, pierced ears.",
+  "network": [
+    { "name": "Hwang Kang-Dae", "url": "", "ship": "", "status": "Romantic", "note": "The love of his life, the boyfie, the guy who saved him from a attempted bank robbery" },
+    { "name": "Hannah Noe", "url": "", "ship": "Mother", "status": "Familial", "note": "The woman that held him together with hugs, words, and her good cooking." }
+  ],
+  "hooks": [],
+  "warnings": ["family dissonance", "multiple personalities", "aluding to parental verbal abuse"],
+  "tagline": ["my monsters are real", "and they're trained", "how to kill", "there's no comin' back and they laugh at how i feel"],
+  "freeform": [
+    {
+      "title": "the gap",
+      "blocks": [
+        { "type": "img", "src": "https://file.garden/adw-XWQycQ4l9foK/Devil/Everett/Untitled-2.png" },
+        { "type": "p", "text": "Everett doesn't exactly remember a version of himself that people were ever comfortable around. That's the tragedy of it. Most people get to lose their ease with the world gradually, through hurt or betrayal, or just time. Eve never had it to lose it. He was four years old the first time a babysitter found a reason to leave early, claiming she just felt something off in the house. Like a draft that she couldn't find the source of. He didn't understand yet what he was doing. He just understood that he made rooms a little colder." },
+        { "type": "p", "text": "He grew up believing is mother was his sister and his grandparents his parents. His sister was older, glamorous in the way teenagers are to small children, always just out of reach. Always somewhere between scolding him or adoring him in away that never quite made sense as sibling affection. But what was he supposed to measure it against? His grandmother ran the house, his grandmother was Mom. The arrangement worked in the sort of way that arrangements work when everyone had agreed to not look at them directly." },
+        { "type": "p", "text": "It held until he was thirteen himself, when the truth came apart in his hands. He doesn't talk much about how he found out. What he talks about, if and when he talks about it at all, is the half hour afterward, sitting on the edge of his bed recalculating every memory he had of her. Every birthday where his sister cried a little to hard. It wasn't that his new story was sadder. He was just fluent in the old one, and now he didn't understand the language of it anymore." },
+        { "type": "p", "text": "He'd been living with her and her husband for about two months when it happened. The first real stretch of time he'd spent under the same roof as the truth. He was still getting used to calling her something other than what he'd called her for thirteen years. The house was still adjusting around him too, the way houses do when someone new and not quiet explained moves into them." },
+        { "type": "p", "text": "The fight started over something small, the way they always seem to. It didn't stay small. Her husband's voice dropped to a register men used right before they stopped using words at all. And then he said it outright, plain enough that there was no version of pretending aftward he hadn't meant it. Ev heard the threat through the wall before he heard the words." },
+        { "type": "p", "text": "Then there's the gap. That's the only way he describes it. A gap, and on the other side of it the man on the floor and Ev standing over him. Saying something low and level in a voice that didn't entirely sound like his and hadn't asked permission to be there. Telling him, with total certainty that no one, no one, talked to his mother like that. Not a hand raised. Not a single blow exchanged. Just a threat answered with a worse one, in a voice that left no room to wonder if he meant it." },
+        { "type": "p", "text": "It was enough, they were out of the house within the week. Ev and his mother, two months into a life he'd barely learned the shape of, undone before he'd even fully unpacked." }
+      ]
+    },
+    {
+      "title": "the voice",
+      "blocks": [
+        { "type": "img", "src": "https://i.pinimg.com/736x/de/da/c0/dedac02704a8ae7951b3a784a5099311.jpg" },
+        { "type": "p", "text": "That's what sent him to therapy. It wasn't the deviation, which by then everyone had made an uneasy peace with, but the gap. The thing that lived in it. He went in expecting to talk it out. Instead hit a wall almost immediately: it wouldn't engage. Not in any session where Ev wasn't actively pulling fear out of someone. It was as if it only trusted the room when it was already afraid, like fear was the only frequency it considered honest. And no therapist was going to let him terrify a patient to satisfy his own diagnosis, so the sessions stalled. Turning more to maintenance than progress. He left each one with answers about coping and none about who lived in that gap." },
+        { "type": "p", "text": "So it stayed where it had always been. A low current at the back of his skull, a voice that offered opinions he hadn't asked for while hiding in the gap of his memories. He got good at folding its half of the conversations into something that looked like his own internal monologue, good enough that most people ever noticed. But he wasn't perfect. Sometimes it slipped out of his mouth before he could catch it, a murmured rebuttal to no one, and he'd cover it with a laugh and a \"sorry, talking to myself\" that was truer than anyone realized." }
+      ]
+    },
+    {
+      "title": "the girls",
+      "blocks": [
+        { "type": "img", "src": "https://file.garden/adw-XWQycQ4l9foK/Devil/Everett/Untitled-3.png" },
+        { "type": "p", "text": "For one uncomplicated stretch of his life, he was just a boy with a girlfriend. They dated through the end of high school and past it, long enough that it stopped being a teenage thing and started being a plan. When she told him she was pregnant he didn't hesitate. He'd had a lot of practice, by then, with people in his life evaporating without warning and he'd promised himself he'd never be the one who did that." },
+        { "type": "p", "text": "She had twins. And somewhere in the hospital, under florescent light and exhaustion that didn't look like the ordinary kind, something in her gave way that nobody braced for. When she was discharged she went home with nothing. Not with him, not with the girls. Just, gone." },
+        { "type": "p", "text": "What followed was the worst stretch of months he could remember. And he'd lived through some bad ones. Two infants who cried in a register that felt indistinguishable from the fear he was built to draw out of people. And he could not stop the thought from circling at 3 a.m. with a screaming baby on each side of him. Maybe it was him. Maybe he was what they were terrified of. He'd paced his mother's living room with one of them against his shoulder, muttering half to the baby and half to the voice that never quite shut up even then." },
+        { "type": "p", "text": "He caught his mother one night, and it broke loose of him entirely. He said it out loud looking at her with tears in his eyes. \"I don't know if I can do this...\"" },
+        { "type": "p", "text": "But his mother caught him, took the girls and told him to sleep. And together as a family they learned to just figure it the fuck out." }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/b0/ad/52/b0ad52ce99041a12623755b307a54231.jpg",
+    "tiles": [
+      "https://i.pinimg.com/736x/d2/7e/20/d27e204ff7f249ff69223500588d7e6a.jpg",
+      "https://file.garden/adw-XWQycQ4l9foK/Devil/Everett/Untitled-2.png",
+      "https://i.pinimg.com/736x/ee/c1/0d/eec10dd682fd6a96b0060bb3e834c5a4.jpg",
+      "https://file.garden/adw-XWQycQ4l9foK/Devil/Everett/Untitled-3.png"
+    ]
+  }
+}
