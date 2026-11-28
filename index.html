@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character Archive</title>
+  <link rel="stylesheet" href="themes/base.css">
+  <link rel="stylesheet" id="theme" href="themes/dyk.css">
+</head>
+<body class="page-roster">
+  <header class="topbar">
+    <a class="topbar__brand" href="index.html"><span class="topbar__site" id="site-name">CHARACTER ARCHIVE</span></a>
+    <span class="topbar__crumb">→ ROSTER</span>
+    <nav class="topbar__sites" id="site-switch" aria-label="Sites"></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="terminal" id="terminal"></section>
+
+    <section class="filters" id="filters" aria-label="Filters"></section>
+
+    <section class="roster" id="roster" aria-live="polite"></section>
+  </main>
+
+  <footer class="foot">CODED BY MSFOXETT</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+  (async () => {
+    const { el, applyGroup, applyTheme, statBars, pill, param } = Archive;
+    const { sites, chars } = await Archive.loadAll();
+
+    const siteKeys = Object.keys(sites).filter(k => chars.some(c => c.site === k));
+    let current = param('site') && sites[param('site')] ? param('site') : siteKeys[0];
+    let filter = { group: 'all', status: 'all' };
+
+    function render() {
+      const site = sites[current];
+      applyTheme(current, site);
+      document.getElementById('site-name').textContent = site.name.toUpperCase();
+      document.title = `${site.short} · Character Archive`;
+
+      /* site switcher (only shows when there's more than one site) */
+      const sw = document.getElementById('site-switch');
+      sw.replaceChildren(...(siteKeys.length > 1 ? siteKeys.map(k =>
+        el('button.sitebtn' + (k === current ? '.is-on' : ''), { type: 'button', onclick: () => { current = k; filter = { group: 'all', status: 'all' }; history.replaceState(null, '', `?site=${k}`); render(); } }, sites[k].short)
+      ) : []));
+
+      const list = chars.filter(c => c.site === current);
+      const groups = [...new Set(list.map(c => c.group))].sort();
+      const statuses = [...new Set(list.map(c => c.status))];
+      const di = {};
+      list.forEach(c => di[c.di] = (di[c.di] || 0) + 1);
+
+      /* terminal header */
+      document.getElementById('terminal').replaceChildren(
+        el('div.terminal__line', '> ' + site.tagline),
+        el('div.terminal__line.dim', `> ${list.length} subject file${list.length === 1 ? '' : 's'} · ${list.filter(c => c.status === 'Active').length} active · ` +
+          Object.keys(di).sort().reverse().map(k => `${k} ×${di[k]}`).join(' · '))
+      );
+
+      /* filters */
+      const fbtn = (key, val, label) => el('button.fbtn' + (filter[key] === val ? '.is-on' : ''), { type: 'button', onclick: () => { filter[key] = val; render(); } }, label);
+      document.getElementById('filters').replaceChildren(...[
+        el('div.filters__row', el('span.filters__label', 'GROUP'), fbtn('group', 'all', 'all'),
+          groups.map(g => { const b = fbtn('group', g, g); applyGroup(b, site, g); b.classList.add('fbtn--group'); return b; })),
+        statuses.length > 1 ? el('div.filters__row', el('span.filters__label', 'STATUS'), fbtn('status', 'all', 'all'), statuses.map(s => fbtn('status', s, s))) : null
+      ].filter(Boolean));
+
+      /* cards */
+      const shown = list
+        .filter(c => filter.group === 'all' || c.group === filter.group)
+        .filter(c => filter.status === 'all' || c.status === filter.status)
+        .sort((a, b) => a.name.localeCompare(b.name));
+
+      document.getElementById('roster').replaceChildren(...shown.map(c => {
+        const card = el('a.card', { href: `character.html?id=${c.id}` },
+          el('div.card__img', el('img', { src: c.images.tiles[1] || c.images.tiles[0], alt: '', loading: 'lazy' })),
+          el('div.card__body',
+            el('div.card__name', c.name),
+            el('div.card__alias', c.alias ? 'AKA ' + c.alias : ' '),
+            el('div.card__pills', pill(c.group, 'pill--group'), pill(c.di, 'pill--di'), c.status !== 'Active' ? pill(c.status, 'pill--status') : null),
+            statBars(c.stats, true)
+          )
+        );
+        applyGroup(card, site, c.group);
+        return card;
+      }));
+    }
+    render();
+  })().catch(err => {
+    document.getElementById('roster').textContent = err.message;
+  });
+  </script>
+</body>
+</html>

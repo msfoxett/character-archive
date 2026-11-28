@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character Archive</title>
+  <link rel="stylesheet" href="themes/base.css">
+  <link rel="stylesheet" id="theme" href="themes/dyk.css">
+</head>
+<body class="page-dossier">
+  <header class="topbar">
+    <a class="topbar__brand" id="back" href="index.html"><span class="topbar__site" id="site-name">CHARACTER ARCHIVE</span></a>
+    <span class="topbar__crumb">→ VIEWING PROFILE</span>
+  </header>
+
+  <main class="wrap" id="dossier"></main>
+
+  <footer class="foot">CODED BY MSFOXETT</footer>
+
+  <script src="assets/app.js"></script>
+  <script>
+  (async () => {
+    const { el, applyGroup, applyTheme, statBars, pill, param } = Archive;
+    const { sites, chars } = await Archive.loadAll();
+    const c = chars.find(x => x.id === param('id'));
+    const root = document.getElementById('dossier');
+    if (!c) { root.textContent = 'Subject file not found.'; return; }
+
+    const site = sites[c.site];
+    applyTheme(c.site, site);
+    applyGroup(document.body, site, c.group);
+    document.title = `${c.name} · ${site.short}`;
+    document.getElementById('site-name').textContent = site.name.toUpperCase();
+    document.getElementById('back').href = `index.html?site=${c.site}`;
+
+    /* ---------- hero ---------- */
+    const tiles = c.images.tiles || [];
+    const hero = el('section.hero',
+      el('div.hero__text',
+        el('div.hero__kicker', c.status === 'Active' ? 'OPERATIVE DOSSIER // SUBJECT FILE ACTIVE' : `OPERATIVE DOSSIER // SUBJECT FILE ${c.status.toUpperCase()}`),
+        el('h1.hero__name', c.name),
+        el('div.hero__meta',
+          c.alias ? el('span.hero__aka', 'AKA ' + c.alias) : null,
+          pill(c.ident['Reg. Status'] || '', 'pill--reg' + ((c.ident['Reg. Status'] || '').startsWith('un') ? '.pill--warn' : '')),
+          pill(c.group, 'pill--group'),
+          pill(c.di, 'pill--di')
+        ),
+        c.tagline?.length ? el('div.hero__tagline', c.tagline.map(t => el('div', t))) : null
+      ),
+      el('div.hero__tiles', tiles.slice(0, 4).map((src, i) => el('div.tile.tile--' + i, el('img', { src, alt: '', loading: 'lazy' }))))
+    );
+
+    /* ---------- sidebar: ident ---------- */
+    const row = (k, v) => v ? el('div.irow', el('span.irow__k', k), el('span.irow__v', v)) : null;
+    const side = el('aside.side',
+      el('div.panel',
+        el('div.panel__head', '// SYS.IDENT'),
+        el('div.fc', el('img', { src: c.images.icon, alt: '' }), el('div', el('div.fc__label', 'FACE CLAIM'), el('div.fc__name', c.faceclaim), el('div.fc__twin', 'TWINNING ALLOWED: ' + (c.twinning ? 'YES' : 'NO')))),
+        Object.entries(c.ident).map(([k, v]) => row(k.toUpperCase(), v))
+      ),
+      c.warnings?.length ? el('div.panel.panel--alert',
+        el('div.panel__head', '// SYS.ALERT'),
+        el('div.panel__sub', 'CONTENT WARNINGS'),
+        el('div.chips', c.warnings.map(w => el('span.chip', w)))
+      ) : null,
+      el('a.btn', { href: c.profile, target: '_blank', rel: 'noopener' }, 'OPEN JCINK PROFILE ↗')
+    );
+
+    /* ---------- tabs ---------- */
+    const tabs = [];
+    const addTab = (key, label, body) => body && tabs.push({ key, label, body });
+
+    addTab('deviation', 'DEVIATION', el('div',
+      el('div.sh', el('span.sh__title', 'Biometric Stats'), el('span.sh__tag', 'SYS.BIOMETRIC // THREAT ASSESSMENT')),
+      statBars(c.stats),
+      el('div.sh', el('span.sh__title', 'Deviations'), el('span.sh__tag', c.di)),
+      el('div.devs', c.deviations.map(d => el('details.dev', { open: true },
+        el('summary.dev__name', d.name),
+        el('p.dev__desc', d.desc),
+        d.weakness ? el('div.dev__weak', el('span.dev__weaklbl', 'WEAKNESS //'), ' ', d.weakness) : null
+      ))),
+      c.skills?.length ? el('div', el('div.sh', el('span.sh__title', 'Skills')), el('div.chips', c.skills.map(s => el('span.chip.chip--plain', s)))) : null,
+      c.mods ? el('div', el('div.sh', el('span.sh__title', 'Body Modifications')), el('p.muted', c.mods)) : null
+    ));
+
+    if (c.network?.length || c.hooks?.length) addTab('network', 'NETWORK', el('div',
+      c.network?.length ? el('div.sh', el('span.sh__title', 'Network'), el('span.sh__tag', 'SYS.SOCIAL // KNOWN ASSOCIATES')) : null,
+      el('div.net', (c.network || []).map(n => el('div.rc.rc--' + (n.status || '').toLowerCase(),
+        el('div.rc__top', n.url ? el('a.rc__name', { href: n.url, target: '_blank', rel: 'noopener' }, n.name) : el('span.rc__name', n.name),
+          el('span.rc__status', n.status)),
+        n.ship ? el('div.rc__ship', n.ship) : null,
+        el('p.rc__note', n.note)
+      ))),
+      c.hooks?.length ? el('div.sh', el('span.sh__title', 'Plot Hooks'), el('span.sh__tag', 'SYS.INTEL // OPEN OBJECTIVES')) : null,
+      el('div.hooks', (c.hooks || []).map(h => el('div.hook', el('div.hook__title', h.title), el('p', h.text))))
+    ));
+
+    const block = b => {
+      switch (b.type) {
+        case 'p': return el('p', b.text);
+        case 'quote': return el('blockquote', (b.lines || [b.text]).map(l => el('div', l)));
+        case 'note': return el('div.note', b.text);
+        case 'h': return el('div.ff__h', b.text);
+        case 'img': return el('img.ff__img', { src: b.src, alt: b.alt || '', loading: 'lazy' });
+        case 'kv': return el('div.kv', b.rows.map(([k, v]) => el('div.kv__row', el('span.kv__k', k), el('span.kv__v', v))));
+        default: return null;
+      }
+    };
+    if (c.freeform?.length) addTab('dossier', 'DOSSIER', el('div',
+      el('div.sh', el('span.sh__title', 'Freeform'), el('span.sh__tag', 'SYS.NOTES // UNSTRUCTURED DATA')),
+      c.freeform.map((sec, i) => el('details.ff', { open: i === 0 },
+        el('summary.ff__title', el('span', sec.title), sec.meta ? el('span.ff__meta', sec.meta) : null),
+        el('div.ff__body', sec.blocks.map(block))
+      ))
+    ));
+
+    const bar = el('div.tabbar', { role: 'tablist' });
+    const panes = el('div.panes');
+    tabs.forEach((t, i) => {
+      const id = 'pane-' + t.key;
+      const btn = el('button.tab' + (i === 0 ? '.is-on' : ''), { type: 'button', role: 'tab', 'aria-controls': id, onclick: () => {
+        bar.querySelectorAll('.tab').forEach(b => b.classList.toggle('is-on', b === btn));
+        panes.querySelectorAll('.pane').forEach(p => p.hidden = p.id !== id);
+      } }, t.label);
+      bar.append(btn);
+      panes.append(el('div.pane', { id, role: 'tabpanel', hidden: i !== 0 }, t.body));
+    });
+
+    root.replaceChildren(hero, el('div.layout', side, el('section.main', bar, panes)));
+  })().catch(err => {
+    document.getElementById('dossier').textContent = err.message;
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "dyk": {
+    "name": "Devil You Know",
+    "short": "DYK",
+    "url": "https://devil.jcink.net",
+    "theme": "dyk",
+    "tagline": "SYS.ACCOUNTS // LINKED CHARACTERS",
+    "groups": {
+      "brown dwarf":  ["#c87938", "#c87938", "#c87938"],
+      "red dwarf":    ["#c1a52a", "#c1a52a", "#c1a52a"],
+      "yellow dwarf": ["#4cb158", "#4cb158", "#4cb158"],
+      "white dwarf":  ["#884ec2", "#884ec2", "#884ec2"],
+      "protostar":    ["#ca4545", "#ca4545", "#ca4545"],
+      "blue giant":   ["#4780c5", "#4780c5", "#4780c5"],
+      "neutron star": ["#cf3071", "#5a2fb8", "#5a2fb8"],
+      "pulsar":       ["#e05a3c", "#8c28be", "#8c28be"],
+      "magnetar":     ["#26c364", "#18b4b4", "#18b4b4"],
+      "solar flare":  ["#d54c2f", "#d08f2a", "#d08f2a"],
+      "comet":        ["#c9a52a", "#2e4bb7", "#2e4bb7"],
+      "aurora":       ["#69bf28", "#b99d22", "#b99d22"],
+      "horizon":      ["#f0785a", "#2896c8", "#2896c8"],
+      "supernova":    ["#31ba9d", "#d2c333", "#cd3645"],
+      "black hole":   ["#520e4f", "#dc5028", "#f0a014"],
+      "nebula":       ["#d15e89", "#30aa86", "#3062c7"],
+      "quasar":       ["#dcc832", "#c850a0", "#c850a0"],
+      "dark matter":  ["#eb6e55", "#af8cd2", "#50c3af"],
+      "void":         ["#8863a6", "#63a676", "#a66396"],
+      "singularity":  ["#7dc3eb", "#376ecd", "#322d96"],
+      "helix":        ["#1ec3b9", "#643cc8", "#82d228"],
+      "equinox":      ["#d25a37", "#6e4baf", "#28b9aa"],
+      "zenith":       ["#3291dc", "#d2af23", "#dc5541"],
+      "corona":       ["#c32d82", "#d7a01e", "#2d64d2"],
+      "unvetted":     ["#777777", "#555555", "#333333"]
+    }
+  }
+}

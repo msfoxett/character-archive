@@ -1,0 +1,61 @@
+/* ==========================================================
+   Theme: Devil You Know (devil.jcink.net)
+   Colors and fonts pulled from the live DYK skin.
+   ========================================================== */
+@import url("https://fonts.cdnfonts.com/css/valorant");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=Poppins:wght@300;400;600&display=swap");
+
+@font-face {
+  font-family: "OCR A Std";
+  src: url("https://files.jcink.net/uploads2/devil/OCR_a___.woff") format("woff"),
+       url("https://files.jcink.net/uploads2/devil/OCR_a___.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root[data-site="dyk"], :root {
+  --bg:          #0e0e0e;
+  --bg-bar:      #0a0a0a;
+  --bg-deep:     #080808;
+  --bg-panel:    #141414;
+  --bg-raised:   #1c1c1c;
+  --line:        #2a2a2a;
+
+  --text:        #cccccc;
+  --text-strong: #ffffff;
+  --text-muted:  #909090;
+  --text-dim:    #555555;
+
+  --accent:      #c87938;              /* DYK orange */
+  --accent2:     #2bb2b2;              /* DYK teal  */
+  --danger:      #ca4545;
+  --danger-bg:   rgba(202, 69, 69, .08);
+
+  --rel-romantic: #d15e89;
+  --rel-familial: #4cb158;
+  --rel-allied:   #2bb2b2;
+
+  --font-display: "VALORANT", "Valorant", "Bebas Neue", sans-serif;
+  --font-heading: "Bebas Neue", sans-serif;
+  --font-mono:    "OCR A Std", "Share Tech Mono", "Courier New", monospace;
+  --font-body:    "Poppins", Arial, sans-serif;
+  --fs: 14px;
+
+  --img-filter: grayscale(.85) contrast(1.05);
+  --pill-clip: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+
+/* DYK flourishes */
+:root[data-site="dyk"] body {
+  background-image:
+    linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+:root[data-site="dyk"] .hero__text::before {
+  content: ""; position: absolute; top: 18px; left: 18px; width: 22px; height: 22px;
+  border-top: 1px solid var(--text-dim); border-left: 1px solid var(--text-dim);
+}
+:root[data-site="dyk"] .hero__kicker::before { content: "◇ "; color: var(--accent); }
+:root[data-site="dyk"] .topbar__site::before { content: "⌂ "; color: var(--accent2); }
+:root[data-site="dyk"] .sh__title::before { content: "[ "; color: var(--accent); }
+:root[data-site="dyk"] .sh__title::after  { content: " ]"; color: var(--accent); }

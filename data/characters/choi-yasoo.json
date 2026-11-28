@@ -1,0 +1,86 @@
+{
+  "id": "choi-yasoo",
+  "site": "dyk",
+  "profile": "https://devil.jcink.net/index.php?showuser=3",
+  "status": "Active",
+  "name": "Choi Yasoo",
+  "alias": "Hellhound / Yaya",
+  "group": "brown dwarf",
+  "ident": {
+    "Age": "26",
+    "Birth Date": "January 20th",
+    "Ethnicity": "Korean",
+    "Hometown": "Seoul, South Korea",
+    "Residence": "halcyon",
+    "District": "city center",
+    "Neighborhood": "the maw",
+    "Occupation": "Hitman/Guard Dog",
+    "Orientation": "Demisexual/Romantic",
+    "Reg. Status": "registered"
+  },
+  "faceclaim": "Christopher Chahn Bahng",
+  "twinning": false,
+  "di": "DI-6",
+  "stats": { "power": 100, "speed": 75, "agility": 50, "endurance": 100, "teamwork": 15, "technique": 15 },
+  "deviations": [
+    {
+      "name": "peak human condition",
+      "desc": "Yasoo's body is naturally in peak physical condition. his body acts like its been pushed to the absolute limits while he did not have to do anything at all.",
+      "weakness": "He is only in peak physical condition. Unfortunately he does not have peak mental condition. Unfortunately due to past activities his mental condition is not in the greatest spot. And peak physical condition does not make him immune to anything. He can still be mortally wounded and fall ill."
+    },
+    {
+      "name": "enhanced senses",
+      "desc": "Yasoo has extremely accurate senses, allowing him to see, hear, smell, tase and feel better than most. He can perceive small objects, hear distant sounds, at different frequencies, detect specific people, objects substances or places, locate their origin, and track targets by smelling. He can also detect harmful and beneficial things by tasting.",
+      "weakness": "Yasoo can very easily become overwhelmed and over stimulated if multiple senses are triggered all at the same time. And unfortunately it happens often and it leaves him in a feral state that can be difficult to calm down."
+    },
+    {
+      "name": "animal characteristics",
+      "desc": "Yasoo has always had some interesting physical characteristics since he was 4 years old. More pronounced canine's. Nails that are thicker, longer and sharper.",
+      "weakness": "The biggest weakness is that it makes him stand out more than he normally would. He's entirely human looking until he smiles or you take a close look at his nails and you realize they are a lot sharper than most. His nails are a pain in the ass to cut and usually require sanding or a dremel in order to dull them down."
+    }
+  ],
+  "skills": ["expert tracking", "ambush expert"],
+  "mods": "",
+  "network": [
+    { "name": "Jeong Soomin", "url": "", "ship": "", "status": "Allied", "note": "Life long best friend and one of only two people who can keep Yaya feeling more human than animal most days." }
+  ],
+  "hooks": [],
+  "warnings": ["Oprphaned Child", "Genetic Experimentation", "Murder", "Gore"],
+  "tagline": ["got a monster inside me", "adrenaline spikes when i'm threatened", "// and if you stay in my way i'm aggressive //"],
+  "freeform": [
+    {
+      "title": "subject file",
+      "blocks": [
+        { "type": "img", "src": "https://i.pinimg.com/736x/13/f5/f2/13f5f23bd09968937d7b15372f5e8c80.jpg" },
+        { "type": "kv", "rows": [
+          ["LAST RECORDED AGE", "13"],
+          ["STATUS", "ESCAPED"],
+          ["THREAT LEVEL", "MODERATE"],
+          ["PROGRAM", "GENETIC ALTERATION"],
+          ["PROJECT DETERMINATION", "FAILURE"],
+          ["OTHER", "A MIX UP DURING GENETIC TESTING HAS LEFT THE SUBJECT WITH IRREVERSIBLE ABNORMALITIES. COGNITIVE FUNCTIONS ARE AFFECTED. TERMINATE PROGRAM UNTIL FURTHER NOTICE."]
+        ]},
+        { "type": "p", "text": "He traded one cage for another it felt like. This one just had a longer leash and a nicer bed. Better food. But there were still rules. So many god damn fucking rules. Do this, do that. These bastards think they owned them just because they took them in? He didn't need them! He could survive just fine on his own. He knew he could." },
+        { "type": "p", "text": "But then he'd be leaving Soomin and Sooyun. And something bristles across his skin and he can't help the feral growl that vibrates across his sternum. Fine, he'd stay. But not because they told him to. Because Soomin and Sooyun were. Only because they where." },
+        { "type": "note", "text": "The one the twins call \"Yaya\" acts as if he was raised by wolves rather than humans. Whatever was done to these kids, I wouldn't consider him a success." },
+        { "type": "p", "text": "They tried to train him like they did the others. They quickly learned that Yaya could not tell the difference between a simulation and a real situation. Early training had cost lives, The White Lotus underestimating Yaya's prey drive. Dummy targets were used. A feral Yaya disappointed when he found a bag filled with fabric and stuffing instead of a target worth catching." },
+        { "type": "p", "text": "Each dissatisfying 'hunt' left him angrier and angrier. Until he went off. The man they found could barely be considered as such anymore. And the only ones that had been able to approach him had been the two that he had arrived with." },
+        { "type": "note", "text": "After the incident today we recommend that Yasoo strictly train with the presence of Soomin or Sooyun to avoid anymore...accidents." },
+        { "type": "p", "text": "By the time their debt was paid Yaya was different and not all at the same time. He functioned just fine most days. Listened well enough to direction and understood(mostly) what he could and could not bite. But that place still haunts him. There are smells, sounds that wake him in the middle of the night that he swears are real." },
+        { "type": "p", "text": "He remembers the wrong things, the bad things, and all it does is make his heart race. The smells are the worst. He has them embedded inside his nostrils and all he wants is to smell something other than metal, other than blood. He's upright in between the space of heart beats. The sound of their breathing, of the steps outside, mingling with the detergent and cleaners and—" },
+        { "type": "p", "text": "He vaguely remembers meeting them for the first time. Its more a feeling, of finally having someone, anyone, to be with." },
+        { "type": "p", "text": "A hand settles at the base of his neck. Pressing hard before moving up through the barely kept head of hair and it all fizzles out to static for a moment. He shakes his head, running his calloused palms over his face before he takes in a shaky breath." },
+        { "type": "p", "text": "\"Sorry...\" He manages to not grunt through the second syllable as he listens to the foot steps go back to bed. Listening to the way the fabric rubs together. Listens harder until he hears that breathing is even, the faint sounds of sleeping before he shoves himself out of bed. He yanks the window open and sits there. Breathing deep the clean cool air until he falls asleep sitting up." }
+      ]
+    }
+  ],
+  "images": {
+    "icon": "https://i.pinimg.com/736x/79/e6/9c/79e69c9cd976b2bb01070f2396a13aea.jpg",
+    "tiles": [
+      "https://64.media.tumblr.com/779a62f20c5014ff5b5ffa1fd77d05b5/c53b1bdd53476459-f8/s540x810/d960a77638fbdfc30c0cb1eee43c3bd39b970aa7.gif",
+      "https://i.pinimg.com/736x/64/b6/1f/64b61f399b4864ca8218c4f29ff8e876.jpg",
+      "https://i.pinimg.com/736x/3e/53/87/3e5387280a2bf7b13a60450123f85599.jpg",
+      "https://i.pinimg.com/736x/29/96/52/299652b813516f42d31cd90ae17c39a3.jpg"
+    ]
+  }
+}
